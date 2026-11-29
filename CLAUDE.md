@@ -313,3 +313,17 @@ Schedule: daily sessions.
   pick (`s26-erpick`: bird/burd, girl/gerl, turn/tirn, her/hur, first/furst, hurt/hirt). Cold spelling boat, soap, cloud, sheep. Quick words does, come,
   here, with, were, again. Phrases dropped (fl5 secure). Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, story fits.
   progress.json next_session now points to 26. Re-check 5 = Session 28.
+- Session 26 result (29 Nov, morning, 39 min, no reloads): story 'The bird at the farm' read 1 cold 92% on marks (toad, does, hurt, seat, turn, feels),
+  20 wcpm (S25's 28 did not hold); audio about 85% (sheep -> 'ship', seat -> 'set', feels -> 'felt': long ee said short). Read 2 99%, 49 wcpm.
+  er / ir / ur picks 6/6 but shirt not read cold, hurt / turn misread in the story. ee or i by ear 4/6; saying short i unclear. Cold spelling boat, soap,
+  cloud, sheep 4/4. Quick words 2/6 (does, come, with, were). Writing: Done tapped after one sentence, the rest written in the fix stage (15.5 min).
+  Status: sp3 -> secure; ph6 -> learning (er / ir / ur not holding; ar / or fine).
+- **Bug found 29 Nov (parent):** the Welcome screen's visible text in S24–S26 still said the S22 line ("round or brown?"); only the spoken `msg` was
+  updated. From S27 both come from one `INTRO = { say, html }` object in the content block: update INTRO for every new page.
+- Session 27 (training, last before Re-check 5) is built from the Session 26 page (ids `s27-`). Story "The red shirt" (67 words: girl, shirt, her, first,
+  hurt, turn; green, seat, feels; does, come, with, were) read twice. Writing: `minSents: 3` on the write item makes the first Done tap with fewer than
+  3 sentences ask for more (the item keeps `nudged_at`); `with_end_mark` now ignores trailing emoji (♡). Cold check shirt, skirt, third, curl, alien jert,
+  toad, does. **does / come / with / were** in sentences (`s27-wpick`, `feedback: "wword"`, `WTIP` is back in the content block; summary `wpick`).
+  ee or i: new pairs by ear (twice, slowly), then the same 8 to say as S26. Spell her, bird, turn, seat. Quick words does, come, with, were, here, want.
+  Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, story fits, Welcome text checked. progress.json next_session now
+  points to 27. Next: Session 28 = Re-check 5.
