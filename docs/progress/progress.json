@@ -10,10 +10,10 @@
     "secure"
   ],
   "next_session": {
-    "number": 28,
-    "kind": "recheck",
-    "title": "Re-check 5 – everything so far (compare with Sessions 8, 13, 18 and 23)",
-    "url": "sessions/session-28.html"
+    "number": 29,
+    "kind": "training",
+    "title": "Training 20 – beat your time, speed words, two-syllable words",
+    "url": "sessions/session-29.html"
   },
   "sessions_completed": [
     1,
@@ -42,7 +42,8 @@
     24,
     25,
     26,
-    27
+    27,
+    28
   ],
   "history": [
     {
@@ -260,6 +261,14 @@
       "duration_min": 29,
       "feeling": "great",
       "summary": "Evening (same day as S26), fresh, felt great, proud and engaged; 29 min, no pauses, no reloads. Story 'The red shirt' (67 words) read 1 cold 91% on marks (were, swing, green, grass, turn, again), 22 wcpm; audio about 85%. Read 2 100%, 62 wcpm (best read 2). Questions 3/3. Writing: three sentences with the buttons, 8.2 min, fixed prezt -> present. Cold check 7/7 (shirt, skirt, third, curl, jert, toad, does). does / come / with / were 6/6 in sentences, quick words 6/6 (were 22 s). ee or i by ear 5/6 (fit -> feet); saying the same 8 as S26: 8/8 (S26 4/8). Spelling her, bird, turn, seat 4/4. No status changes; Re-check 5 next."
+    },
+    {
+      "session": 28,
+      "title": "Re-check 5 – everything so far (compare with Sessions 8, 13, 18 and 23)",
+      "date": "2026-11-29",
+      "duration_min": 24,
+      "feeling": "great",
+      "summary": "Re-check 5, 20:22 Sydney, the 3rd session that day (not on its own day); 24 min + a 55-s pause; felt great, proud and engaged. Cold story 'At the beach' 93% on marks (his, water, far, from), 17 wcpm; audio about 85-88%, word by word with long gaps (S23 98% / 22, S18 91% / 20, S8 95% / 21). Questions 3/3. New words 18/20 (crate, cloak not read; er / ir / ur 3/3). Alien words 4/4. Tricky words 19/19 (first 12: 12/12). Spelling 13/14, same 10: 10/10 (boat and seat fixed; jumped -> jomped). By ear 6/6. Free writing: 2 sentences, 15 words ('Frist', 'ubrelo'). Status: fl1, ph6, ph7 -> secure. Word level now strong; first-read pace on new text is the main gap."
     }
   ],
   "skills": {
@@ -417,6 +426,12 @@
           "correct": 4,
           "total": 4,
           "note": "Saying ship, sit, fill, hit: all clear (S26 1/4)"
+        },
+        {
+          "session": 28,
+          "correct": 4,
+          "total": 4,
+          "note": "RE-CHECK 5 by ear: bug, cap, hut, mud right"
         }
       ]
     },
@@ -485,6 +500,12 @@
           "correct": 1,
           "total": 1,
           "note": "Re-check 4: crust"
+        },
+        {
+          "session": 28,
+          "correct": 1,
+          "total": 1,
+          "note": "RE-CHECK 5 new word: plump right"
         }
       ]
     },
@@ -582,6 +603,12 @@
           "correct": 3,
           "total": 3,
           "note": "Re-check 4 new words: grape, smile, stone"
+        },
+        {
+          "session": 28,
+          "correct": 2,
+          "total": 3,
+          "note": "RE-CHECK 5 new words: bride, smoke right; crate not read"
         }
       ]
     },
@@ -793,13 +820,25 @@
           "correct": 4,
           "total": 4,
           "note": "Saying sheep, seat, feel, heat: all clear"
+        },
+        {
+          "session": 28,
+          "correct": 5,
+          "total": 6,
+          "note": "RE-CHECK 5 new words: stray, greet (47 s), steam (47 s), brew, due right; cloak not read"
+        },
+        {
+          "session": 28,
+          "correct": 2,
+          "total": 2,
+          "note": "RE-CHECK 5 by ear: seat, ship right (S23 ship -> sheep)"
         }
       ]
     },
     "ph6": {
       "area": "phonics",
       "name": "R-controlled vowels",
-      "status": "learning",
+      "status": "secure",
       "evidence": [
         {
           "session": 1,
@@ -932,13 +971,25 @@
           "correct": 4,
           "total": 4,
           "note": "COLD check er / ir / ur: shirt (not read in S26), skirt, third, curl all read; girl, shirt, her, first, hurt right in the story, turn misread (2nd story running)"
+        },
+        {
+          "session": 28,
+          "correct": 6,
+          "total": 6,
+          "note": "RE-CHECK 5 new words: mall, spark, cork, herd, chirp, surf all right (er / ir / ur cold in new words)"
+        },
+        {
+          "session": 28,
+          "correct": null,
+          "total": null,
+          "note": "Status -> secure: er / ir / ur held cold: S27 4/4, Re-check 5 herd, chirp, surf (ar / or secure since S23)"
         }
       ]
     },
     "ph7": {
       "area": "phonics",
       "name": "Diphthongs",
-      "status": "learning",
+      "status": "secure",
       "evidence": [
         {
           "session": 1,
@@ -1041,6 +1092,18 @@
           "correct": 2,
           "total": 2,
           "note": "COLD check: loud (14 s), mouth read"
+        },
+        {
+          "session": 28,
+          "correct": 2,
+          "total": 2,
+          "note": "RE-CHECK 5 new words: spout (29 s), frown right (S23 count not read)"
+        },
+        {
+          "session": 28,
+          "correct": null,
+          "total": null,
+          "note": "Status -> secure: ou / ow right cold in S25, S26, S28 (spout, frown)"
         }
       ]
     },
@@ -1120,6 +1183,12 @@
           "correct": 2,
           "total": 2,
           "note": "COLD check: tight, might read (new igh words, the day after the igh rule); bright read in the S25 story"
+        },
+        {
+          "session": 28,
+          "correct": 1,
+          "total": 1,
+          "note": "RE-CHECK 5 new word: flight right"
         }
       ]
     },
@@ -1231,6 +1300,12 @@
           "correct": 1,
           "total": 1,
           "note": "Re-check 4: landed"
+        },
+        {
+          "session": 28,
+          "correct": 1,
+          "total": 1,
+          "note": "RE-CHECK 5 new word: hunted right"
         }
       ]
     },
@@ -1334,13 +1409,19 @@
           "correct": 1,
           "total": 1,
           "note": "Alien jert read (er)"
+        },
+        {
+          "session": 28,
+          "correct": 4,
+          "total": 4,
+          "note": "RE-CHECK 5: jarn, torb, zight, glew (S14 0/4, S18 2/4, S23 4/4)"
         }
       ]
     },
     "fl1": {
       "area": "fluency",
       "name": "Instant high-frequency words",
-      "status": "learning",
+      "status": "secure",
       "evidence": [
         {
           "session": 1,
@@ -1581,6 +1662,18 @@
           "correct": 6,
           "total": 6,
           "note": "Quick words does, come, with, were, here, want all read; slow: were 22 s, here 12 s, want 12 s, with 9 s. were and again misread in the story"
+        },
+        {
+          "session": 28,
+          "correct": 19,
+          "total": 19,
+          "note": "RE-CHECK 5 tricky words alone, straight away: all 18 + does. First 12: 12/12 (S8 7, S13 10, S18 11, S23 11). Slowest: there 17 s, friend 9 s, have 7 s"
+        },
+        {
+          "session": 28,
+          "correct": null,
+          "total": null,
+          "note": "Status -> secure: 19/19 straight away in Re-check 5 after 13/13 in S27"
         }
       ]
     },
@@ -1768,6 +1861,12 @@
           "correct": 61,
           "total": 67,
           "note": "Story 'The red shirt' (67 words) read 1 cold, take 1: 91% (were, swing, green, grass, turn, again; 1 self-correction), 22 wcpm. Read 2 100%, 62 wcpm (best read 2 so far). AUDIO (whisper): were -> 'are', 'want to swing, said Dad' -> 'run?', 'Pip ran' left out, 'gave her a seat on the green grass' -> 'A, C, C on the ground', feels -> 'felt', 'turn again' -> 'to-go': about 85%. Read 2 audio: seat -> 'sit'"
+        },
+        {
+          "session": 28,
+          "correct": 57,
+          "total": 61,
+          "note": "RE-CHECK 5 cold story 'At the beach' (level B, 61 words, read once): 93% on marks (his, water, far, from; 1 self-correction), 17 wcpm. S23 98% / 22, S18 91% / 20, S13 91% / 13, S8 95% / 21. AUDIO (whisper): his left out, in -> 'on', dug -> 'dog', filled -> 'fell / felt', water and new left out, far -> 'four / farm', of -> 'off': about 85-88%. Done as the 3rd session that day (S26 morning, S27 17:30, S28 20:22): likely tired"
         }
       ]
     },
@@ -1913,6 +2012,12 @@
           "correct": null,
           "total": null,
           "note": "Read 1 cold 22 wcpm on 67 words (S26 20, S25 28). Read 2 62 wcpm (+40). Parent: reads in phrases, pauses at full stops, sounds words out aloud first"
+        },
+        {
+          "session": 28,
+          "correct": null,
+          "total": null,
+          "note": "RE-CHECK 5: 17 wcpm cold, word by word after the first two sentences (long gaps on the audio). Pace on new text still about 17-22 wcpm since S8, while practised reads reach 43-62 wcpm"
         }
       ]
     },
@@ -2279,6 +2384,12 @@
           "correct": 2,
           "total": 2,
           "note": "Literal questions about 'The red shirt'"
+        },
+        {
+          "session": 28,
+          "correct": 2,
+          "total": 2,
+          "note": "RE-CHECK 5: literal questions about the beach story"
         }
       ]
     },
@@ -2426,6 +2537,12 @@
           "correct": 1,
           "total": 1,
           "note": "Why did Mum give Pip a seat? right (she hurt her leg)"
+        },
+        {
+          "session": 28,
+          "correct": 1,
+          "total": 1,
+          "note": "RE-CHECK 5: why the new hole was dug far from the sea, right"
         }
       ]
     },
@@ -2609,6 +2726,12 @@
           "correct": null,
           "total": null,
           "note": "Writing (picture, 'Yesterday'): 'Yesterday a girl had birthday. / Then she poped the ballon. / At the end she opened the present.' Three sentences in order, 17 words, Then and At the end buttons used, 8.2 min (the 3-sentence nudge was not needed)"
+        },
+        {
+          "session": 28,
+          "correct": null,
+          "total": null,
+          "note": "RE-CHECK 5 free writing, no frame: 'Frist the boy had a ubrelo. / Then the boy saw a dog in the rain.' 2 sentences, 15 words, in order with First / Then of her own (S8 1 / 11 words, S13 1 / 15, S18 2 / 13, S23 2 / 11)"
         }
       ]
     },
@@ -2742,6 +2865,12 @@
           "correct": null,
           "total": null,
           "note": "All three sentences with a capital and a full stop"
+        },
+        {
+          "session": 28,
+          "correct": null,
+          "total": null,
+          "note": "RE-CHECK 5: both sentences with a capital and a full stop, no help"
         }
       ]
     },
@@ -2968,6 +3097,12 @@
           "correct": null,
           "total": null,
           "note": "Past doing words in all three (had, popped as 'poped', opened); 'had birthday' (no 'a')"
+        },
+        {
+          "session": 28,
+          "correct": null,
+          "total": null,
+          "note": "RE-CHECK 5: past doing words had, saw"
         }
       ]
     },
@@ -3225,6 +3360,12 @@
           "correct": 1,
           "total": 1,
           "note": "Re-check 4: stuck right (S18 'stuk')"
+        },
+        {
+          "session": 28,
+          "correct": 1,
+          "total": 1,
+          "note": "RE-CHECK 5 spelling: stuck"
         }
       ]
     },
@@ -3334,6 +3475,12 @@
           "correct": 3,
           "total": 3,
           "note": "Re-check 4: said, with, because right (also S18, S19)"
+        },
+        {
+          "session": 28,
+          "correct": 3,
+          "total": 3,
+          "note": "RE-CHECK 5 spelling: said, with, because"
         }
       ]
     },
@@ -3605,6 +3752,12 @@
           "correct": 4,
           "total": 4,
           "note": "Spelling her, bird, turn (er / ir / ur, typed for the first time), seat all right"
+        },
+        {
+          "session": 28,
+          "correct": 9,
+          "total": 9,
+          "note": "RE-CHECK 5 spelling: make, bike, home, rain, play, tree, boat (S23 'bout'), seat (S23 'saet'), kite"
         }
       ]
     },
@@ -3729,6 +3882,12 @@
           "correct": 1,
           "total": 1,
           "note": "Re-check 4: jumped right"
+        },
+        {
+          "session": 28,
+          "correct": 0,
+          "total": 1,
+          "note": "RE-CHECK 5 spelling: jumped -> 'jomped' (vowel slip, -ed right; S23 right)"
         }
       ]
     },

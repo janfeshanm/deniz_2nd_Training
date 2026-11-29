@@ -337,3 +337,14 @@ Schedule: daily sessions.
   `same10` with s23_correct 9); the same 6 hearing items; free writing about a new picture (boy, dog, rain, umbrella), no frame. The wrap-up story table compares
   with S23 / S18 / S8. Its Welcome text ("Show-me day") is fixed in the page and matches the spoken line. Tested end to end at 412×915 in headless Chrome:
   no errors, no sideways scroll, story fits. progress.json next_session now points to 28.
+- Session 28 result (Re-check 5, 29 Nov, 20:22, the THIRD session that day, 24 min): cold story 'At the beach' 93% on marks (his, water, far, from),
+  17 wcpm (audio about 85-88%, word by word): S23 98% / 22, S18 91% / 20, S13 91% / 13, S8 95% / 21. New words 18/20 (crate, cloak; er / ir / ur 3/3),
+  alien 4/4, tricky 19/19 (first 12: 12/12), spelling 13/14 and same 10: 10/10 (boat, seat fixed; jumped -> jomped), by ear 6/6, free writing 2 sentences /
+  15 words. Status: fl1, ph6, ph7 -> secure. Word level is strong; first-read pace on new text (fl3) is the main gap. Ask for one session a day.
+- Session 29 (training, first of a fluency block) is built from the Session 27 page (ids `s29-`). Story "The lost rabbit" (59 words, with two-syllable
+  rabbit, garden, basket, eating, carrot as a baseline) read twice. **Beat your time:** a second passage step re-reads the S28 Re-check story once
+  (`story: BEACH`, `single: true`; summary `reread` with `compare_s28`). **Speed words:** a third passage step with 24 known words as the "story"
+  (`story: SPEED`, `level: "words"`; summary `speed`). Passage steps take `q1` for their first prompt. Writing (three sentences). NEW **two-syllable words**
+  (ph10): teach sun·set, pic·nic, rab·bit, bas·ket; `RULE_2S` (cover half, read each part, put together); read kitten, napkin, carpet, insect, rocket,
+  magnet, thunder, alien zimpot (summary `two`). Spell jumped, hunted, picnic, sunset (sp8, sp6). Quick words his, from, water, there, friend, have.
+  Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, all three passages fit. progress.json next_session now points to 29.
