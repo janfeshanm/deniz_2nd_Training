@@ -10,10 +10,10 @@
     "secure"
   ],
   "next_session": {
-    "number": 27,
-    "kind": "training",
-    "title": "Training 19 – does / come / with / were, er / ir / ur, ee or i",
-    "url": "sessions/session-27.html"
+    "number": 28,
+    "kind": "recheck",
+    "title": "Re-check 5 – everything so far (compare with Sessions 8, 13, 18 and 23)",
+    "url": "sessions/session-28.html"
   },
   "sessions_completed": [
     1,
@@ -41,7 +41,8 @@
     23,
     24,
     25,
-    26
+    26,
+    27
   ],
   "history": [
     {
@@ -251,6 +252,14 @@
       "duration_min": 39,
       "feeling": "great",
       "summary": "Morning, fresh, felt great, proud and engaged; 39 min, no pauses, no reloads. Story 'The bird at the farm' (74 words) read 1 cold 92% on marks (toad, does, hurt, seat, turn, feels), 20 wcpm (S25 28); audio about 85% (sheep -> 'ship', seat -> 'set', feels -> 'felt'). Read 2 99%, 49 wcpm. Questions 3/3. Writing: three sentences (feedes, saw, went), but Done after one sentence; 15.5 min. Cold check 6/8 (shirt, does not read; burn, church, vurt, loud, mouth, goat right). ee or i by ear 4/6 (S25 2/6); saying short i unclear 1/4. er / ir / ur spelling picks 6/6. Cold spelling boat, soap, cloud, sheep 4/4. Quick words 2/6 (does, come, with, were not straight away). Status: sp3 -> secure; ph6 -> learning (er / ir / ur)."
+    },
+    {
+      "session": 27,
+      "title": "Training 19 – does / come / with / were, er / ir / ur, ee or i",
+      "date": "2026-11-29",
+      "duration_min": 29,
+      "feeling": "great",
+      "summary": "Evening (same day as S26), fresh, felt great, proud and engaged; 29 min, no pauses, no reloads. Story 'The red shirt' (67 words) read 1 cold 91% on marks (were, swing, green, grass, turn, again), 22 wcpm; audio about 85%. Read 2 100%, 62 wcpm (best read 2). Questions 3/3. Writing: three sentences with the buttons, 8.2 min, fixed prezt -> present. Cold check 7/7 (shirt, skirt, third, curl, jert, toad, does). does / come / with / were 6/6 in sentences, quick words 6/6 (were 22 s). ee or i by ear 5/6 (fit -> feet); saying the same 8 as S26: 8/8 (S26 4/8). Spelling her, bird, turn, seat 4/4. No status changes; Re-check 5 next."
     }
   ],
   "skills": {
@@ -396,6 +405,18 @@
           "correct": 1,
           "total": 4,
           "note": "Saying short i: ship clear; sit, fill, hit not clear. Vowel-length contrast (listening and speaking), likely first-language related; reading of short-i words in text is fine"
+        },
+        {
+          "session": 27,
+          "correct": 5,
+          "total": 6,
+          "note": "Hear ee vs short i: fit -> feet"
+        },
+        {
+          "session": 27,
+          "correct": 4,
+          "total": 4,
+          "note": "Saying ship, sit, fill, hit: all clear (S26 1/4)"
         }
       ]
     },
@@ -754,6 +775,24 @@
           "correct": 3,
           "total": 4,
           "note": "Saying them: sheep, feel, heat clear, seat not. AUDIO: long ee said short in the story (sheep -> 'ship', seat -> 'set', feed -> 'fit', feels -> 'felt')"
+        },
+        {
+          "session": 27,
+          "correct": 1,
+          "total": 1,
+          "note": "COLD check: toad read (misread in the S26 story)"
+        },
+        {
+          "session": 27,
+          "correct": 5,
+          "total": 6,
+          "note": "Hear long ee vs short i, new pairs, twice slowly: fit -> feet (S26 4/6, S25 2/6)"
+        },
+        {
+          "session": 27,
+          "correct": 4,
+          "total": 4,
+          "note": "Saying sheep, seat, feel, heat: all clear"
         }
       ]
     },
@@ -887,6 +926,12 @@
           "correct": null,
           "total": null,
           "note": "Status secure -> learning: ar / or stay secure, but er / ir / ur (taught S25) not yet holding cold or in text (shirt, hurt, turn)"
+        },
+        {
+          "session": 27,
+          "correct": 4,
+          "total": 4,
+          "note": "COLD check er / ir / ur: shirt (not read in S26), skirt, third, curl all read; girl, shirt, her, first, hurt right in the story, turn misread (2nd story running)"
         }
       ]
     },
@@ -1283,6 +1328,12 @@
           "correct": 1,
           "total": 1,
           "note": "Alien vurt read (ur)"
+        },
+        {
+          "session": 27,
+          "correct": 1,
+          "total": 1,
+          "note": "Alien jert read (er)"
         }
       ]
     },
@@ -1512,6 +1563,24 @@
           "correct": 2,
           "total": 6,
           "note": "Quick words: here, again straight away; does, come, with, were not (S25 all six read but slow)"
+        },
+        {
+          "session": 27,
+          "correct": 1,
+          "total": 1,
+          "note": "COLD check: does read (not read in S26)"
+        },
+        {
+          "session": 27,
+          "correct": 6,
+          "total": 6,
+          "note": "does / come / with / were in sentences 6/6"
+        },
+        {
+          "session": 27,
+          "correct": 6,
+          "total": 6,
+          "note": "Quick words does, come, with, were, here, want all read; slow: were 22 s, here 12 s, want 12 s, with 9 s. were and again misread in the story"
         }
       ]
     },
@@ -1693,6 +1762,12 @@
           "correct": 68,
           "total": 74,
           "note": "Story 'The bird at the farm' (74 words) read 1 cold, take 1: 92% (toad, does, hurt, seat, turn, feels; 2 self-corrections), 20 wcpm. Read 2 99% (feels), 49 wcpm. AUDIO (whisper): more slips than marked: farm -> 'forest', first left out, sheep -> 'ship', toad -> 'toy', does -> 'get those', sore -> 'store', seat -> 'set', turn -> 'toy… torn', feed -> 'fit', feels -> 'felt': about 85%. Read 2 audio: sheep -> 'ship', toad -> 'toy', feels -> 'filled'"
+        },
+        {
+          "session": 27,
+          "correct": 61,
+          "total": 67,
+          "note": "Story 'The red shirt' (67 words) read 1 cold, take 1: 91% (were, swing, green, grass, turn, again; 1 self-correction), 22 wcpm. Read 2 100%, 62 wcpm (best read 2 so far). AUDIO (whisper): were -> 'are', 'want to swing, said Dad' -> 'run?', 'Pip ran' left out, 'gave her a seat on the green grass' -> 'A, C, C on the ground', feels -> 'felt', 'turn again' -> 'to-go': about 85%. Read 2 audio: seat -> 'sit'"
         }
       ]
     },
@@ -1832,6 +1907,12 @@
           "correct": null,
           "total": null,
           "note": "Read 1 cold 20 wcpm on 74 words (S25 28 wcpm on 73): the S25 rise did not hold on a story with new er / ir / ur words. Read 2 49 wcpm (+29)"
+        },
+        {
+          "session": 27,
+          "correct": null,
+          "total": null,
+          "note": "Read 1 cold 22 wcpm on 67 words (S26 20, S25 28). Read 2 62 wcpm (+40). Parent: reads in phrases, pauses at full stops, sounds words out aloud first"
         }
       ]
     },
@@ -2192,6 +2273,12 @@
           "correct": 2,
           "total": 2,
           "note": "Literal questions about 'The bird at the farm'"
+        },
+        {
+          "session": 27,
+          "correct": 2,
+          "total": 2,
+          "note": "Literal questions about 'The red shirt'"
         }
       ]
     },
@@ -2333,6 +2420,12 @@
           "correct": 1,
           "total": 1,
           "note": "Why did the bird go up, up, up? right (its leg was better)"
+        },
+        {
+          "session": 27,
+          "correct": 1,
+          "total": 1,
+          "note": "Why did Mum give Pip a seat? right (she hurt her leg)"
         }
       ]
     },
@@ -2510,6 +2603,12 @@
           "correct": null,
           "total": null,
           "note": "Writing (picture, 'Yesterday'): 'Yesterday a boy feedes a bread to the duck. / Then they saw a tree. / At the end the boy went home.' Three sentences in order, 21 words, each ending '.♡'. She tapped Done after the first sentence and wrote the other two in the fix stage; 15.5 min in all (write 6.4, fix 9.1)"
+        },
+        {
+          "session": 27,
+          "correct": null,
+          "total": null,
+          "note": "Writing (picture, 'Yesterday'): 'Yesterday a girl had birthday. / Then she poped the ballon. / At the end she opened the present.' Three sentences in order, 17 words, Then and At the end buttons used, 8.2 min (the 3-sentence nudge was not needed)"
         }
       ]
     },
@@ -2637,6 +2736,12 @@
           "correct": null,
           "total": null,
           "note": "All three sentences with a capital and a full stop (she added a ♡ after each)"
+        },
+        {
+          "session": 27,
+          "correct": null,
+          "total": null,
+          "note": "All three sentences with a capital and a full stop"
         }
       ]
     },
@@ -2857,6 +2962,12 @@
           "correct": null,
           "total": null,
           "note": "Past doing words saw, went; feed -> 'feedes' (present tense with an extra e); 'a bread'"
+        },
+        {
+          "session": 27,
+          "correct": null,
+          "total": null,
+          "note": "Past doing words in all three (had, popped as 'poped', opened); 'had birthday' (no 'a')"
         }
       ]
     },
@@ -3041,6 +3152,12 @@
           "correct": null,
           "total": null,
           "note": "Read back and fix: added sentences 2 and 3 after the read back; no word in sentence 1 changed"
+        },
+        {
+          "session": 27,
+          "correct": null,
+          "total": null,
+          "note": "Read back and fix (58 s): prezt -> present"
         }
       ]
     },
@@ -3482,6 +3599,12 @@
           "correct": 4,
           "total": 4,
           "note": "Cold spelling boat, soap, cloud, sheep all right (boat right first try two sessions running, 'bout' 4 times before S25)"
+        },
+        {
+          "session": 27,
+          "correct": 4,
+          "total": 4,
+          "note": "Spelling her, bird, turn (er / ir / ur, typed for the first time), seat all right"
         }
       ]
     },

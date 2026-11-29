@@ -327,3 +327,13 @@ Schedule: daily sessions.
   ee or i: new pairs by ear (twice, slowly), then the same 8 to say as S26. Spell her, bird, turn, seat. Quick words does, come, with, were, here, want.
   Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, story fits, Welcome text checked. progress.json next_session now
   points to 27. Next: Session 28 = Re-check 5.
+- Session 27 result (29 Nov, evening, the same day as S26, 29 min): story 'The red shirt' read 1 cold 91% on marks (were, swing, green, grass, turn,
+  again), 22 wcpm; audio about 85%. Read 2 100%, **62 wcpm** (best read 2). Writing: three sentences with the buttons in 8.2 min (no nudge needed), fixed
+  prezt -> present. Cold check 7/7 (shirt, skirt, third, curl, jert, toad, does). does / come / with / were 6/6 in sentences, quick words 6/6. ee or i by ear 5/6;
+  saying the same 8 as S26: 8/8 (S26 4/8). Spelling her, bird, turn, seat 4/4. No status changes.
+- Session 28 is **Re-check 5** (kind `recheck`), built from the Session 23 page (same steps, `check` / `single` on, ids `s28-`). Story "At the beach" (level B,
+  61 words, read once, no pattern loaded); 20 new words for every pattern taught, now with er / ir / ur (`summary.words.by_pattern`); the same four alien
+  words; the same 18 tricky words + does (`summary.tricky_same12` carries s8 / s13 / s18 / s23 counts); the same 14 spellings (`before` = her S23 answer;
+  `same10` with s23_correct 9); the same 6 hearing items; free writing about a new picture (boy, dog, rain, umbrella), no frame. The wrap-up story table compares
+  with S23 / S18 / S8. Its Welcome text ("Show-me day") is fixed in the page and matches the spoken line. Tested end to end at 412×915 in headless Chrome:
+  no errors, no sideways scroll, story fits. progress.json next_session now points to 28.

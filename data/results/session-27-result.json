@@ -1,0 +1,2102 @@
+{
+  "schema": "deniz-session/1",
+  "session": 27,
+  "kind": "training",
+  "title": "Training 19 – does / come / with / were, er / ir / ur, ee or i",
+  "focus": [
+    "fl1",
+    "ph6",
+    "ph1",
+    "ph5",
+    "fl2",
+    "fl3",
+    "sp3",
+    "wr6",
+    "wr15",
+    "wr21"
+  ],
+  "started_at": "2026-11-29T06:33:30.404Z",
+  "finished_at": "2026-11-29T07:02:51.462Z",
+  "duration_sec": 1761,
+  "device": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "parent_context": {
+    "energy": "fresh",
+    "predictive_off": "yes",
+    "record": "yes",
+    "voice": "English United States (en_US)",
+    "mic_ok": true
+  },
+  "steps": [
+    {
+      "id": "s27-read-shirt",
+      "skills": [
+        "fl2",
+        "fl3"
+      ],
+      "mode": "parent",
+      "started_at": "2026-11-29T06:33:49.124Z",
+      "duration_sec": 230,
+      "items": [
+        {
+          "prompt": "pip",
+          "expected": "pip",
+          "response": "pip",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "is",
+          "expected": "is",
+          "response": "is",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "girl",
+          "expected": "girl",
+          "response": "girl",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "with",
+          "expected": "with",
+          "response": "with",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "red",
+          "expected": "red",
+          "response": "red",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "shirt",
+          "expected": "shirt",
+          "response": "shirt",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "her",
+          "expected": "her",
+          "response": "her",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "mum",
+          "expected": "mum",
+          "response": "mum",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "dad",
+          "expected": "dad",
+          "response": "dad",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "were",
+          "expected": "were",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "at",
+          "expected": "at",
+          "response": "at",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "park",
+          "expected": "park",
+          "response": "park",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "with",
+          "expected": "with",
+          "response": "with",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "her",
+          "expected": "her",
+          "response": "her",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "does",
+          "expected": "does",
+          "response": "does",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "pip",
+          "expected": "pip",
+          "response": "pip",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "want",
+          "expected": "want",
+          "response": "want",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "to",
+          "expected": "to",
+          "response": "to",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "swing",
+          "expected": "swing",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "said",
+          "expected": "said",
+          "response": "said",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "dad",
+          "expected": "dad",
+          "response": "dad",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "pip",
+          "expected": "pip",
+          "response": "pip",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "ran",
+          "expected": "ran",
+          "response": "ran",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "first",
+          "expected": "first",
+          "response": "first",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "she",
+          "expected": "she",
+          "response": "she",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "went",
+          "expected": "went",
+          "response": "went",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "up",
+          "expected": "up",
+          "response": "up",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "down",
+          "expected": "down",
+          "response": "down",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "up",
+          "expected": "up",
+          "response": "up",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "then",
+          "expected": "then",
+          "response": "then",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "she",
+          "expected": "she",
+          "response": "she",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "fell",
+          "expected": "fell",
+          "response": "fell",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "hurt",
+          "expected": "hurt",
+          "response": "hurt",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "her",
+          "expected": "her",
+          "response": "her",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "leg",
+          "expected": "leg",
+          "response": "leg",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "come",
+          "expected": "come",
+          "response": "come",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "here",
+          "expected": "here",
+          "response": "here",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "said",
+          "expected": "said",
+          "response": "said",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "mum",
+          "expected": "mum",
+          "response": "mum",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "mum",
+          "expected": "mum",
+          "response": "mum",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "gave",
+          "expected": "gave",
+          "response": "gave",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "her",
+          "expected": "her",
+          "response": "her",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "seat",
+          "expected": "seat",
+          "response": "seat",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "on",
+          "expected": "on",
+          "response": "on",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "green",
+          "expected": "green",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "grass",
+          "expected": "grass",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "it",
+          "expected": "it",
+          "response": "it",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "feels",
+          "expected": "feels",
+          "response": "feels",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "better",
+          "expected": "better",
+          "response": "better",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "now",
+          "expected": "now",
+          "response": "now",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "said",
+          "expected": "said",
+          "response": "said",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "pip",
+          "expected": "pip",
+          "response": "pip",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "can",
+          "expected": "can",
+          "response": "can",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "i",
+          "expected": "i",
+          "response": "i",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "have",
+          "expected": "have",
+          "response": "have",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "turn",
+          "expected": "turn",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "again",
+          "expected": "again",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        }
+      ],
+      "score": {
+        "correct": 61,
+        "total": 67
+      },
+      "notes": "Story first (67 words; er / ir / ur girl, shirt, her, first, hurt, turn; ee green, seat, feels; short i Pip, with, swing; does, come, with, were, want, again, here). Repeated reading: read 1 (cold, scored), model read by the phone, read 2 (practised). Items are read 1.",
+      "level": "B",
+      "words": 67,
+      "errors": 6,
+      "accuracy": 91,
+      "seconds": 165,
+      "wcpm": 22,
+      "self_corrections": 1,
+      "read1": {
+        "errors": 6,
+        "words": 67,
+        "accuracy": 91,
+        "seconds": 165,
+        "wcpm": 22,
+        "self_corrections": 1,
+        "misread": [
+          "were",
+          "swing",
+          "green",
+          "grass",
+          "turn",
+          "again"
+        ]
+      },
+      "read2": {
+        "errors": 0,
+        "words": 67,
+        "accuracy": 100,
+        "seconds": 65,
+        "wcpm": 62,
+        "self_corrections": 1,
+        "misread": []
+      },
+      "behaviours": [
+        "Reads in phrases",
+        "Pauses at full stops",
+        "Sounds words out aloud first"
+      ],
+      "take": 1
+    },
+    {
+      "id": "s27-comp",
+      "skills": [
+        "co6",
+        "co7"
+      ],
+      "mode": "auto",
+      "started_at": "2026-11-29T06:44:26.634Z",
+      "duration_sec": 23,
+      "items": [
+        {
+          "prompt": "What colour was Pip's shirt?",
+          "expected": "Red",
+          "response": "Red",
+          "correct": true,
+          "skills": [
+            "co6"
+          ],
+          "kind": "literal",
+          "modality": "reading",
+          "attempts": 1,
+          "ms": 13039,
+          "skipped": false
+        },
+        {
+          "prompt": "Where were they?",
+          "expected": "At the park",
+          "response": "At the park",
+          "correct": true,
+          "skills": [
+            "co6"
+          ],
+          "kind": "literal",
+          "modality": "reading",
+          "attempts": 1,
+          "ms": 3966,
+          "skipped": false
+        },
+        {
+          "prompt": "Why did Mum give Pip a seat?",
+          "expected": "She hurt her leg",
+          "response": "She hurt her leg",
+          "correct": true,
+          "skills": [
+            "co7"
+          ],
+          "kind": "inference",
+          "modality": "reading",
+          "attempts": 1,
+          "ms": 5705,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 3,
+        "total": 3
+      },
+      "notes": "Questions about the red shirt story."
+    },
+    {
+      "id": "s27-write",
+      "skills": [
+        "wr6",
+        "wr8",
+        "wr16",
+        "wr15",
+        "wr21"
+      ],
+      "mode": "writing",
+      "started_at": "2026-11-29T06:45:15.296Z",
+      "duration_sec": 494,
+      "items": [
+        {
+          "prompt": "What happened yesterday? Write three sentences: first, then, at the end. Each one needs a doing word, like had or opened! Tap Done when all three are written.",
+          "kind": "picture",
+          "pic": "👧 🎂 🎈 🎁",
+          "response": "Yesterday a girl had birthday.\nThen she poped the ballon.\nAt the end she opened the present.",
+          "first_text": "Yesterday a girl had birthday.\nThen she poped the ballon.\nAt the end she opened the prezt.",
+          "edited_after_reading": true,
+          "correct": null,
+          "skills": [
+            "wr6",
+            "wr8",
+            "wr16",
+            "wr15",
+            "wr21"
+          ],
+          "attempts": 1,
+          "ms": 494459,
+          "write_ms": 436273,
+          "fix_ms": 58186,
+          "deletes": 27,
+          "fix_deletes": 10,
+          "stats": {
+            "chars": 92,
+            "words": 17,
+            "starts_with_capital": true,
+            "ends_with_punct": true,
+            "lowercase_i": 0,
+            "magic_e_words": [],
+            "starts_with_given": true,
+            "joining_words": [
+              "then"
+            ],
+            "comma_without_space": 0
+          },
+          "first_stats": {
+            "chars": 90,
+            "words": 17,
+            "starts_with_capital": true,
+            "ends_with_punct": true,
+            "lowercase_i": 0,
+            "magic_e_words": [],
+            "starts_with_given": true,
+            "joining_words": [
+              "then"
+            ],
+            "comma_without_space": 0
+          },
+          "used_then_btn": true,
+          "used_end_btn": true,
+          "nudged_at": null,
+          "skipped": false
+        }
+      ],
+      "score": null,
+      "notes": "Three sentences about yesterday ('Yesterday' given, ➕ Then, ➕ At the end), a doing word in each; Done asks once for more if fewer than 3; then read back and find one word to fix (first_text kept)."
+    },
+    {
+      "id": "s27-cold-read",
+      "skills": [
+        "ph6",
+        "ph12",
+        "ph5",
+        "fl1"
+      ],
+      "mode": "parent",
+      "started_at": "2026-11-29T06:53:36.988Z",
+      "duration_sec": 82,
+      "items": [
+        {
+          "prompt": "shirt",
+          "expected": "shirt",
+          "response": "shirt",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ir",
+          "skills": [
+            "ph6"
+          ],
+          "attempts": 1,
+          "ms": 15094,
+          "skipped": false
+        },
+        {
+          "prompt": "skirt",
+          "expected": "skirt",
+          "response": "skirt",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ir",
+          "skills": [
+            "ph6"
+          ],
+          "attempts": 1,
+          "ms": 7207,
+          "skipped": false
+        },
+        {
+          "prompt": "third",
+          "expected": "third",
+          "response": "third",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ir",
+          "skills": [
+            "ph6"
+          ],
+          "attempts": 1,
+          "ms": 5442,
+          "skipped": false
+        },
+        {
+          "prompt": "curl",
+          "expected": "curl",
+          "response": "curl",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ur",
+          "skills": [
+            "ph6"
+          ],
+          "attempts": 1,
+          "ms": 21288,
+          "skipped": false
+        },
+        {
+          "prompt": "jert",
+          "expected": "jert",
+          "response": "jert",
+          "correct": true,
+          "nonsense": true,
+          "gpc": "er",
+          "skills": [
+            "ph12"
+          ],
+          "attempts": 1,
+          "ms": 15471,
+          "skipped": false
+        },
+        {
+          "prompt": "toad",
+          "expected": "toad",
+          "response": "toad",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "oa",
+          "skills": [
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 12494,
+          "skipped": false
+        },
+        {
+          "prompt": "does",
+          "expected": "does",
+          "response": "does",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 4571,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 7,
+        "total": 7
+      },
+      "notes": "COLD check (no reminder): shirt (not read in S26), skirt, third, curl, alien jert (er / ir / ur), toad (oa, misread in the S26 story), does. Parent-scored, first try."
+    },
+    {
+      "id": "s27-wpick",
+      "skills": [
+        "fl1"
+      ],
+      "mode": "auto",
+      "started_at": "2026-11-29T06:55:08.642Z",
+      "duration_sec": 61,
+      "items": [
+        {
+          "prompt": "does",
+          "expected": "does",
+          "response": "does",
+          "options": [
+            "does",
+            "come",
+            "with",
+            "were"
+          ],
+          "correct": true,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 11837,
+          "skipped": false,
+          "sentence": "___ it hurt?"
+        },
+        {
+          "prompt": "come",
+          "expected": "come",
+          "response": "come",
+          "options": [
+            "come",
+            "does",
+            "were",
+            "with"
+          ],
+          "correct": true,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 6400,
+          "skipped": false,
+          "sentence": "Please ___ here!"
+        },
+        {
+          "prompt": "with",
+          "expected": "with",
+          "response": "with",
+          "options": [
+            "with",
+            "were",
+            "come",
+            "does"
+          ],
+          "correct": true,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 23536,
+          "skipped": false,
+          "sentence": "Can I go ___ you?"
+        },
+        {
+          "prompt": "were",
+          "expected": "were",
+          "response": "were",
+          "options": [
+            "were",
+            "with",
+            "does",
+            "come"
+          ],
+          "correct": true,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 3875,
+          "skipped": false,
+          "sentence": "They ___ at the park."
+        },
+        {
+          "prompt": "does",
+          "expected": "does",
+          "response": "does",
+          "options": [
+            "does",
+            "were",
+            "come",
+            "with"
+          ],
+          "correct": true,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 4858,
+          "skipped": false,
+          "sentence": "___ your cat like fish?"
+        },
+        {
+          "prompt": "were",
+          "expected": "were",
+          "response": "were",
+          "options": [
+            "were",
+            "come",
+            "with",
+            "does"
+          ],
+          "correct": true,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 10718,
+          "skipped": false,
+          "sentence": "We ___ very happy."
+        }
+      ],
+      "score": {
+        "correct": 6,
+        "total": 6
+      },
+      "notes": "Tricky words in a sentence: does (2), come, with, were (2). The phone says the sentence. First try scored."
+    },
+    {
+      "id": "s27-hear",
+      "skills": [
+        "ph1",
+        "ph5"
+      ],
+      "mode": "auto",
+      "started_at": "2026-11-29T06:57:20.586Z",
+      "duration_sec": 104,
+      "items": [
+        {
+          "prompt": "beat",
+          "expected": "beat",
+          "response": "beat",
+          "options": [
+            "beat",
+            "bit"
+          ],
+          "correct": true,
+          "skills": [
+            "ph1",
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 17617,
+          "skipped": false
+        },
+        {
+          "prompt": "fit",
+          "expected": "fit",
+          "response": "feet",
+          "options": [
+            "feet",
+            "fit"
+          ],
+          "correct": false,
+          "skills": [
+            "ph1",
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 5144,
+          "skipped": false
+        },
+        {
+          "prompt": "chip",
+          "expected": "chip",
+          "response": "chip",
+          "options": [
+            "cheap",
+            "chip"
+          ],
+          "correct": true,
+          "skills": [
+            "ph1",
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 12224,
+          "skipped": false
+        },
+        {
+          "prompt": "deep",
+          "expected": "deep",
+          "response": "deep",
+          "options": [
+            "deep",
+            "dip"
+          ],
+          "correct": true,
+          "skills": [
+            "ph1",
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 13975,
+          "skipped": false
+        },
+        {
+          "prompt": "lick",
+          "expected": "lick",
+          "response": "lick",
+          "options": [
+            "leak",
+            "lick"
+          ],
+          "correct": true,
+          "skills": [
+            "ph1",
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 42014,
+          "skipped": false
+        },
+        {
+          "prompt": "feel",
+          "expected": "feel",
+          "response": "feel",
+          "options": [
+            "feel",
+            "fill"
+          ],
+          "correct": true,
+          "skills": [
+            "ph1",
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 12924,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 5,
+        "total": 6
+      },
+      "notes": "Hear a word twice, slowly, then tap it: long ee vs short i, new pairs (beat/bit, fit/feet, chip/cheap, deep/dip, lick/leak, feel/fill). S26 4/6, S25 2/6. First try scored."
+    },
+    {
+      "id": "s27-ee-read",
+      "skills": [
+        "ph1",
+        "ph5"
+      ],
+      "mode": "parent",
+      "started_at": "2026-11-29T06:59:14.566Z",
+      "duration_sec": 43,
+      "items": [
+        {
+          "prompt": "ship",
+          "expected": "ship",
+          "response": "ship",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "ph1"
+          ],
+          "attempts": 1,
+          "ms": 5479,
+          "skipped": false
+        },
+        {
+          "prompt": "sheep",
+          "expected": "sheep",
+          "response": "sheep",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ee",
+          "skills": [
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 2452,
+          "skipped": false
+        },
+        {
+          "prompt": "sit",
+          "expected": "sit",
+          "response": "sit",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "ph1"
+          ],
+          "attempts": 1,
+          "ms": 2333,
+          "skipped": false
+        },
+        {
+          "prompt": "seat",
+          "expected": "seat",
+          "response": "seat",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ea",
+          "skills": [
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 2407,
+          "skipped": false
+        },
+        {
+          "prompt": "fill",
+          "expected": "fill",
+          "response": "fill",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "ph1"
+          ],
+          "attempts": 1,
+          "ms": 11530,
+          "skipped": false
+        },
+        {
+          "prompt": "feel",
+          "expected": "feel",
+          "response": "feel",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ee",
+          "skills": [
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 4797,
+          "skipped": false
+        },
+        {
+          "prompt": "hit",
+          "expected": "hit",
+          "response": "hit",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "ph1"
+          ],
+          "attempts": 1,
+          "ms": 8836,
+          "skipped": false
+        },
+        {
+          "prompt": "heat",
+          "expected": "heat",
+          "response": "heat",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "ea",
+          "skills": [
+            "ph5"
+          ],
+          "attempts": 1,
+          "ms": 4746,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 8,
+        "total": 8
+      },
+      "notes": "She reads ship, sheep, sit, seat, fill, feel, hit, heat aloud (same 8 as S26: 4/8, short ones unclear); ✓ = the right vowel (short i or long ee) clearly. Parent-scored, first try."
+    },
+    {
+      "id": "s27-spell",
+      "skills": [
+        "sp3"
+      ],
+      "mode": "auto",
+      "started_at": "2026-11-29T07:00:02.366Z",
+      "duration_sec": 56,
+      "items": [
+        {
+          "prompt": "her",
+          "sentence": "This is her hat.",
+          "expected": "her",
+          "response": "her",
+          "correct": true,
+          "before": null,
+          "skills": [
+            "sp3"
+          ],
+          "attempts": 1,
+          "ms": 12922,
+          "deletes": 0,
+          "skipped": false
+        },
+        {
+          "prompt": "bird",
+          "sentence": "A bird can fly.",
+          "expected": "bird",
+          "response": "bird",
+          "correct": true,
+          "before": null,
+          "skills": [
+            "sp3"
+          ],
+          "attempts": 1,
+          "ms": 12477,
+          "deletes": 1,
+          "skipped": false
+        },
+        {
+          "prompt": "turn",
+          "sentence": "It is my turn.",
+          "expected": "turn",
+          "response": "turn",
+          "correct": true,
+          "before": null,
+          "skills": [
+            "sp3"
+          ],
+          "attempts": 1,
+          "ms": 11116,
+          "deletes": 0,
+          "skipped": false
+        },
+        {
+          "prompt": "seat",
+          "sentence": "Sit on the seat.",
+          "expected": "seat",
+          "response": "seat",
+          "correct": true,
+          "before": null,
+          "skills": [
+            "sp3"
+          ],
+          "attempts": 1,
+          "ms": 19178,
+          "deletes": 2,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 4,
+        "total": 4
+      },
+      "notes": "Dictated: her, bird, turn (er / ir / ur, picked right 6/6 in S26, now typed), seat (ea). First try scored; retry kept separately."
+    },
+    {
+      "id": "s27-quick",
+      "skills": [
+        "fl1"
+      ],
+      "mode": "parent",
+      "started_at": "2026-11-29T07:01:00.671Z",
+      "duration_sec": 60,
+      "items": [
+        {
+          "prompt": "does",
+          "expected": "does",
+          "response": "does",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 2867,
+          "skipped": false
+        },
+        {
+          "prompt": "come",
+          "expected": "come",
+          "response": "come",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 2517,
+          "skipped": false
+        },
+        {
+          "prompt": "with",
+          "expected": "with",
+          "response": "with",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 8742,
+          "skipped": false
+        },
+        {
+          "prompt": "were",
+          "expected": "were",
+          "response": "were",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 21553,
+          "skipped": false
+        },
+        {
+          "prompt": "here",
+          "expected": "here",
+          "response": "here",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 11512,
+          "skipped": false
+        },
+        {
+          "prompt": "want",
+          "expected": "want",
+          "response": "want",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 12453,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 6,
+        "total": 6
+      },
+      "notes": "Common words (S26 not straight away: does, come, with, were): ✓ = read straight away."
+    }
+  ],
+  "child_feeling": "great",
+  "parent_note": "",
+  "observations": [
+    "Read er / ir / ur words right in the story (girl, shirt, hurt, turn)",
+    "Said sheep / ship clearly (long ee, short i)",
+    "Read does / come / with / were straight away",
+    "Found and fixed something in her writing",
+    "Put a doing word in each sentence",
+    "Read the phrases smoothly",
+    "Read the story in phrases",
+    "Said the sounds while typing",
+    "Found letters faster on the keyboard",
+    "Proud and engaged"
+  ],
+  "summary": {
+    "story": {
+      "read1": {
+        "errors": 6,
+        "words": 67,
+        "accuracy": 91,
+        "seconds": 165,
+        "wcpm": 22,
+        "self_corrections": 1,
+        "misread": [
+          "were",
+          "swing",
+          "green",
+          "grass",
+          "turn",
+          "again"
+        ]
+      },
+      "read2": {
+        "errors": 0,
+        "words": 67,
+        "accuracy": 100,
+        "seconds": 65,
+        "wcpm": 62,
+        "self_corrections": 1,
+        "misread": []
+      },
+      "behaviours": [
+        "Reads in phrases",
+        "Pauses at full stops",
+        "Sounds words out aloud first"
+      ],
+      "take": 1,
+      "takes_started": 1,
+      "reads_logged": 2,
+      "first_ever_read": {
+        "step": "s27-read-shirt",
+        "take": 1,
+        "n": 1,
+        "at": "2026-11-29T06:38:36.349Z",
+        "errors": 6,
+        "words": 67,
+        "accuracy": 91,
+        "seconds": 165,
+        "wcpm": 22,
+        "self_corrections": 1,
+        "misread": [
+          "were",
+          "swing",
+          "green",
+          "grass",
+          "turn",
+          "again"
+        ]
+      },
+      "gain_wcpm": 40
+    },
+    "comp": {
+      "correct": 3,
+      "total": 3,
+      "pct": 100
+    },
+    "writing": {
+      "text": "Yesterday a girl had birthday.\nThen she poped the ballon.\nAt the end she opened the present.",
+      "first_text": "Yesterday a girl had birthday.\nThen she poped the ballon.\nAt the end she opened the prezt.",
+      "edited_after_reading": true,
+      "write_ms": 436273,
+      "fix_ms": 58186,
+      "stats": {
+        "chars": 92,
+        "words": 17,
+        "starts_with_capital": true,
+        "ends_with_punct": true,
+        "lowercase_i": 0,
+        "magic_e_words": [],
+        "starts_with_given": true,
+        "joining_words": [
+          "then"
+        ],
+        "comma_without_space": 0
+      },
+      "ms": 494459,
+      "used_then_btn": true,
+      "used_end_btn": true,
+      "sentences": [
+        "Yesterday a girl had birthday.",
+        "Then she poped the ballon.",
+        "At the end she opened the present."
+      ],
+      "with_capital": 3,
+      "with_end_mark": 3
+    },
+    "cold_read": {
+      "correct": 7,
+      "total": 7,
+      "pct": 100,
+      "misread": []
+    },
+    "wpick": {
+      "correct": 6,
+      "total": 6,
+      "pct": 100,
+      "wrong": []
+    },
+    "hear": {
+      "correct": 5,
+      "total": 6,
+      "pct": 83,
+      "wrong": [
+        "fit → feet"
+      ]
+    },
+    "ee_read": {
+      "correct": 8,
+      "total": 8,
+      "pct": 100,
+      "misread": []
+    },
+    "spell": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100,
+      "misspelt": []
+    },
+    "spell_after": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100
+    },
+    "quick": {
+      "correct": 6,
+      "total": 6,
+      "pct": 100,
+      "not_yet": [],
+      "slow": [
+        "with 9s",
+        "were 22s",
+        "here 12s",
+        "want 12s"
+      ]
+    },
+    "flags": [
+      "Voice used: English United States (en_US).",
+      "Story pace 22 → 62 words per minute after listening (+40).",
+      "ee / short i by ear: fit → feet.",
+      "Read back and fix: she changed her writing (58 s).",
+      "Writing: 3 sentence(s), 3 with a capital, 3 with an end mark, 494 s."
+    ],
+    "suggested_progress": {
+      "fl2": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 61,
+        "total": 67,
+        "pct": 91
+      },
+      "co6": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 2,
+        "total": 2,
+        "pct": 100
+      },
+      "co7": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 1,
+        "total": 1,
+        "pct": 100
+      },
+      "ph6": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 4,
+        "total": 4,
+        "pct": 100
+      },
+      "ph12": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 1,
+        "total": 1,
+        "pct": 100
+      },
+      "ph5": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 10,
+        "total": 11,
+        "pct": 91
+      },
+      "fl1": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 13,
+        "total": 13,
+        "pct": 100
+      },
+      "ph1": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 9,
+        "total": 10,
+        "pct": 90
+      },
+      "sp3": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 4,
+        "total": 4,
+        "pct": 100
+      }
+    },
+    "evidence": [
+      {
+        "skill": "fl2",
+        "session": 27,
+        "step": "s27-read-shirt",
+        "correct": 61,
+        "total": 67,
+        "note": "Story first (67 words; er / ir / ur girl, shirt, her, first, hurt, turn; ee green, seat, feels; short i Pip, with, swing; does, come, with, were, want, again, here). Repeated reading: read 1 (cold, scored), model read by the phone, read 2 (practised). Items are read 1."
+      },
+      {
+        "skill": "co6",
+        "session": 27,
+        "step": "s27-comp",
+        "correct": 2,
+        "total": 2,
+        "note": "Questions about the red shirt story."
+      },
+      {
+        "skill": "co7",
+        "session": 27,
+        "step": "s27-comp",
+        "correct": 1,
+        "total": 1,
+        "note": "Questions about the red shirt story."
+      },
+      {
+        "skill": "ph6",
+        "session": 27,
+        "step": "s27-cold-read",
+        "correct": 4,
+        "total": 4,
+        "note": "COLD check (no reminder): shirt (not read in S26), skirt, third, curl, alien jert (er / ir / ur), toad (oa, misread in the S26 story), does. Parent-scored, first try."
+      },
+      {
+        "skill": "ph12",
+        "session": 27,
+        "step": "s27-cold-read",
+        "correct": 1,
+        "total": 1,
+        "note": "COLD check (no reminder): shirt (not read in S26), skirt, third, curl, alien jert (er / ir / ur), toad (oa, misread in the S26 story), does. Parent-scored, first try."
+      },
+      {
+        "skill": "ph5",
+        "session": 27,
+        "step": "s27-cold-read",
+        "correct": 1,
+        "total": 1,
+        "note": "COLD check (no reminder): shirt (not read in S26), skirt, third, curl, alien jert (er / ir / ur), toad (oa, misread in the S26 story), does. Parent-scored, first try."
+      },
+      {
+        "skill": "fl1",
+        "session": 27,
+        "step": "s27-cold-read",
+        "correct": 1,
+        "total": 1,
+        "note": "COLD check (no reminder): shirt (not read in S26), skirt, third, curl, alien jert (er / ir / ur), toad (oa, misread in the S26 story), does. Parent-scored, first try."
+      },
+      {
+        "skill": "fl1",
+        "session": 27,
+        "step": "s27-wpick",
+        "correct": 6,
+        "total": 6,
+        "note": "Tricky words in a sentence: does (2), come, with, were (2). The phone says the sentence. First try scored."
+      },
+      {
+        "skill": "ph1",
+        "session": 27,
+        "step": "s27-hear",
+        "correct": 5,
+        "total": 6,
+        "note": "Hear a word twice, slowly, then tap it: long ee vs short i, new pairs (beat/bit, fit/feet, chip/cheap, deep/dip, lick/leak, feel/fill). S26 4/6, S25 2/6. First try scored."
+      },
+      {
+        "skill": "ph5",
+        "session": 27,
+        "step": "s27-hear",
+        "correct": 5,
+        "total": 6,
+        "note": "Hear a word twice, slowly, then tap it: long ee vs short i, new pairs (beat/bit, fit/feet, chip/cheap, deep/dip, lick/leak, feel/fill). S26 4/6, S25 2/6. First try scored."
+      },
+      {
+        "skill": "ph1",
+        "session": 27,
+        "step": "s27-ee-read",
+        "correct": 4,
+        "total": 4,
+        "note": "She reads ship, sheep, sit, seat, fill, feel, hit, heat aloud (same 8 as S26: 4/8, short ones unclear); ✓ = the right vowel (short i or long ee) clearly. Parent-scored, first try."
+      },
+      {
+        "skill": "ph5",
+        "session": 27,
+        "step": "s27-ee-read",
+        "correct": 4,
+        "total": 4,
+        "note": "She reads ship, sheep, sit, seat, fill, feel, hit, heat aloud (same 8 as S26: 4/8, short ones unclear); ✓ = the right vowel (short i or long ee) clearly. Parent-scored, first try."
+      },
+      {
+        "skill": "sp3",
+        "session": 27,
+        "step": "s27-spell",
+        "correct": 4,
+        "total": 4,
+        "note": "Dictated: her, bird, turn (er / ir / ur, picked right 6/6 in S26, now typed), seat (ea). First try scored; retry kept separately."
+      },
+      {
+        "skill": "fl1",
+        "session": 27,
+        "step": "s27-quick",
+        "correct": 6,
+        "total": 6,
+        "note": "Common words (S26 not straight away: does, come, with, were): ✓ = read straight away."
+      }
+    ],
+    "caveat": "Training session: scores are first tries. Scores are the answers standing at the end; anything replaced after Back, every story take, pauses and reloads are in attempt_history. Judge with that in mind."
+  },
+  "recordings": [
+    {
+      "step": "s27-read-shirt",
+      "take": 1,
+      "read": 1,
+      "scored": true,
+      "at": "2026-11-29T06:37:15.990Z",
+      "file": "session-27-read-shirt-take1-1.webm",
+      "seconds": 165,
+      "mime": "audio/webm;codecs=opus",
+      "bytes": 1573313
+    },
+    {
+      "step": "s27-read-shirt",
+      "take": 1,
+      "read": 2,
+      "scored": true,
+      "at": "2026-11-29T06:44:06.588Z",
+      "file": "session-27-read-shirt-take1-2.webm",
+      "seconds": 65,
+      "mime": "audio/webm;codecs=opus",
+      "bytes": 795708
+    }
+  ],
+  "paused_sec": 0,
+  "active_sec": 1761,
+  "attempt_history": {
+    "pauses": [],
+    "page_loads": [],
+    "redone_after_back": [],
+    "story_reads": [
+      {
+        "step": "s27-read-shirt",
+        "take": 1,
+        "n": 1,
+        "at": "2026-11-29T06:38:36.349Z",
+        "errors": 6,
+        "words": 67,
+        "accuracy": 91,
+        "seconds": 165,
+        "wcpm": 22,
+        "self_corrections": 1,
+        "misread": [
+          "were",
+          "swing",
+          "green",
+          "grass",
+          "turn",
+          "again"
+        ]
+      },
+      {
+        "step": "s27-read-shirt",
+        "take": 1,
+        "n": 2,
+        "at": "2026-11-29T06:44:25.978Z",
+        "errors": 0,
+        "words": 67,
+        "accuracy": 100,
+        "seconds": 65,
+        "wcpm": 62,
+        "self_corrections": 1,
+        "misread": []
+      }
+    ],
+    "story_takes": {
+      "s27-read-shirt": 1
+    },
+    "earlier_tries_before_start_over": []
+  }
+}
