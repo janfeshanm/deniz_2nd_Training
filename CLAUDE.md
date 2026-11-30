@@ -360,3 +360,12 @@ Schedule: daily sessions.
   Spell jumped, hunted, picnic, magnet. Quick words water, friend, have, people, because, once. The parent is asked to tap every slip in read 1 (meaning-
   keeping swaps too), as the S29 audio showed more than was marked. Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, all
   three passages fit. progress.json next_session now points to 30.
+- Session 30 result (30 Nov, 20:54, the second session that day, 36 min + 21 min of pauses): story 'The kitten in the rain' read 1 cold 95% on marks
+  (kitten, gave), 20 wcpm; audio about 85% (had -> 'has', began -> 'begun', gave -> 'got'). Read 2 98%, 51 wcpm. Beat your time on the S29 story 25 -> 53 wcpm.
+  Speed words 22/24 in 62 s (S29 61 s): not moving. Yesterday words 5/6 (had -> have); writing all in the past (kicked, got, was). Long words 7/8 (goblin).
+  Spelling jumped -> 'jump' again, picnic -> 'piknick'. Status: sp6 -> learning.
+- Session 31 (training, fluency block) is built from the Session 30 page (ids `s31-`). Story "The cheeky monkey" (58 words) read twice; beat your time on the
+  S30 kitten story (`s31-read-kitten-again`); 4 yesterday words that change (had, ate, made, came); writing (family drives to the beach); the same 24 speed
+  words (3rd time); long words (goblin, velvet, plastic + blanket, hiccup, button, chicken, alien flintop); new `RULE_ED` card ("we say jumpt but write ed")
+  right before spelling jumped, played, rabbit, basket; quick words water, after, every, many, any, again. Tested end to end at 412×915 in headless Chrome:
+  no errors, no sideways scroll, all three passages fit. progress.json next_session now points to 31. S32 = last training, Re-check 6 = S33.
