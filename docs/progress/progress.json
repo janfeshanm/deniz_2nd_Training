@@ -2,7 +2,7 @@
   "schema": "deniz-progress/1",
   "child": "Deniz",
   "year": 2,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "status_scale": [
     "not_checked",
     "not_yet",
@@ -10,10 +10,10 @@
     "secure"
   ],
   "next_session": {
-    "number": 29,
+    "number": 30,
     "kind": "training",
-    "title": "Training 20 – beat your time, speed words, two-syllable words",
-    "url": "sessions/session-29.html"
+    "title": "Training 21 – beat your time, yesterday words, speed words, two-syllable words",
+    "url": "sessions/session-30.html"
   },
   "sessions_completed": [
     1,
@@ -43,7 +43,8 @@
     25,
     26,
     27,
-    28
+    28,
+    29
   ],
   "history": [
     {
@@ -269,6 +270,14 @@
       "duration_min": 24,
       "feeling": "great",
       "summary": "Re-check 5, 20:22 Sydney, the 3rd session that day (not on its own day); 24 min + a 55-s pause; felt great, proud and engaged. Cold story 'At the beach' 93% on marks (his, water, far, from), 17 wcpm; audio about 85-88%, word by word with long gaps (S23 98% / 22, S18 91% / 20, S8 95% / 21). Questions 3/3. New words 18/20 (crate, cloak not read; er / ir / ur 3/3). Alien words 4/4. Tricky words 19/19 (first 12: 12/12). Spelling 13/14, same 10: 10/10 (boat and seat fixed; jumped -> jomped). By ear 6/6. Free writing: 2 sentences, 15 words ('Frist', 'ubrelo'). Status: fl1, ph6, ph7 -> secure. Word level now strong; first-read pace on new text is the main gap."
+    },
+    {
+      "session": 29,
+      "title": "Training 20 – beat your time, speed words, two-syllable words",
+      "date": "2026-11-30",
+      "duration_min": 42,
+      "feeling": "great",
+      "summary": "Afternoon (15:13 Sydney), one session that day, fresh, felt great; 42 min, no pauses or reloads. Story 'The lost rabbit' (59 words) read 1 cold 93% on marks (under, green, bush, basket), 25 wcpm; audio about 85% (Pop -> 'Pip', garden -> 'ground', basket -> 'box'). Read 2 100%, 62 wcpm. Questions 2/3 on first answers (Where was Pop? changed after Back). Beat your time: S28 beach story re-read 93%, 34 wcpm (S28 cold 17). Writing: three sentences, but present tense after 'Yesterday' (picks, goes); fixed piks, gos. Speed words 22/24 in 61 s (crate, cloak). NEW two-syllable words 7/8 (kitten not read; insect 98 s). Spelling 1/4 first try (jump, honted, picnik; sunset right). Quick words 5/6 (water). No status changes."
     }
   ],
   "skills": {
@@ -609,6 +618,12 @@
           "correct": 2,
           "total": 3,
           "note": "RE-CHECK 5 new words: bride, smoke right; crate not read"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "Speed words: crate not read again (S28 too)"
         }
       ]
     },
@@ -832,6 +847,12 @@
           "correct": 2,
           "total": 2,
           "note": "RE-CHECK 5 by ear: seat, ship right (S23 ship -> sheep)"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "Speed words: cloak not read again (S28 too)"
         }
       ]
     },
@@ -1233,6 +1254,12 @@
           "correct": 2,
           "total": 3,
           "note": "Y1 check two-syllable words: rabbit, sunset right; picnic not read"
+        },
+        {
+          "session": 29,
+          "correct": 7,
+          "total": 8,
+          "note": "NEW two-syllable words after teaching (sun·set, pic·nic, rab·bit, bas·ket): napkin, carpet, insect (98 s), rocket, magnet, thunder, alien zimpot right; kitten not read (132 s). In the story before teaching: under, basket misread; rabbit, garden, eating, carrot right on marks (audio: garden -> 'ground', basket -> 'box')"
         }
       ]
     },
@@ -1415,6 +1442,12 @@
           "correct": 4,
           "total": 4,
           "note": "RE-CHECK 5: jarn, torb, zight, glew (S14 0/4, S18 2/4, S23 4/4)"
+        },
+        {
+          "session": 29,
+          "correct": 1,
+          "total": 1,
+          "note": "Alien zimpot read (two syllables)"
         }
       ]
     },
@@ -1674,6 +1707,12 @@
           "correct": null,
           "total": null,
           "note": "Status -> secure: 19/19 straight away in Re-check 5 after 13/13 in S27"
+        },
+        {
+          "session": 29,
+          "correct": 5,
+          "total": 6,
+          "note": "Quick words his, from, there straight away (3 s), friend 6 s, have 7 s; water not read (12 s)"
         }
       ]
     },
@@ -1867,6 +1906,12 @@
           "correct": 57,
           "total": 61,
           "note": "RE-CHECK 5 cold story 'At the beach' (level B, 61 words, read once): 93% on marks (his, water, far, from; 1 self-correction), 17 wcpm. S23 98% / 22, S18 91% / 20, S13 91% / 13, S8 95% / 21. AUDIO (whisper): his left out, in -> 'on', dug -> 'dog', filled -> 'fell / felt', water and new left out, far -> 'four / farm', of -> 'off': about 85-88%. Done as the 3rd session that day (S26 morning, S27 17:30, S28 20:22): likely tired"
+        },
+        {
+          "session": 29,
+          "correct": 55,
+          "total": 59,
+          "note": "Story 'The lost rabbit' (59 words) read 1 cold, take 1: 93% on marks (under, green, bush, basket; 2 self-corrections), 25 wcpm. Read 2 100%, 62 wcpm. AUDIO (whisper): more slips than marked: Pop -> 'Pip' (twice), garden -> 'ground', under -> 'in the', bush -> 'bus / bosh', basket -> 'box', hug -> 'hog', long stalls on Ben / gave: about 85%"
         }
       ]
     },
@@ -2018,6 +2063,12 @@
           "correct": null,
           "total": null,
           "note": "RE-CHECK 5: 17 wcpm cold, word by word after the first two sentences (long gaps on the audio). Pace on new text still about 17-22 wcpm since S8, while practised reads reach 43-62 wcpm"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "Cold story 25 wcpm (S28 17, S27 22). Beat your time: the S28 Re-check story re-read one day later 93%, 34 wcpm, 101 s (S28 cold 17 wcpm, 198 s): pace doubles on familiar text. Speed words (24 known single words, timed): 22/24 in 61 s = 22 wcpm (crate, cloak not read; audio rough: shout -> 'short', coat -> 'cold', from -> 'front')"
         }
       ]
     },
@@ -2134,6 +2185,12 @@
           "correct": 6,
           "total": 6,
           "note": "Phrases read smoothly 6/6 (a girl and a bird, her first turn, a goat on the road, come here, what a loud shout, turn on the light)"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "Beach story re-read (familiar text): 34 wcpm; audio still stalls on 'filled it with water' and 'still there at the end of the day'"
         }
       ]
     },
@@ -2390,6 +2447,12 @@
           "correct": 2,
           "total": 2,
           "note": "RE-CHECK 5: literal questions about the beach story"
+        },
+        {
+          "session": 29,
+          "correct": 1,
+          "total": 2,
+          "note": "Literal questions: Where was Pop? first answered 'In the box', then changed to 'In a basket' after ‹ Back (first answer counts); What pet? right"
         }
       ]
     },
@@ -2543,6 +2606,12 @@
           "correct": 1,
           "total": 1,
           "note": "RE-CHECK 5: why the new hole was dug far from the sea, right"
+        },
+        {
+          "session": 29,
+          "correct": 1,
+          "total": 1,
+          "note": "Why did Ben give Pop a hug? right"
         }
       ]
     },
@@ -2732,6 +2801,12 @@
           "correct": null,
           "total": null,
           "note": "RE-CHECK 5 free writing, no frame: 'Frist the boy had a ubrelo. / Then the boy saw a dog in the rain.' 2 sentences, 15 words, in order with First / Then of her own (S8 1 / 11 words, S13 1 / 15, S18 2 / 13, S23 2 / 11)"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "Writing (picture, 'Yesterday'): 'Yesterday a girl picks appls from the tree. / Then she saw a bastget. / At the end she goes home.' Three sentences in order with the buttons, 5.4 min"
         }
       ]
     },
@@ -2871,6 +2946,12 @@
           "correct": null,
           "total": null,
           "note": "RE-CHECK 5: both sentences with a capital and a full stop, no help"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "All three sentences with a capital and a full stop"
         }
       ]
     },
@@ -3103,6 +3184,12 @@
           "correct": null,
           "total": null,
           "note": "RE-CHECK 5: past doing words had, saw"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "After 'Yesterday' she used present-tense doing words (picks, goes); saw right"
         }
       ]
     },
@@ -3293,6 +3380,12 @@
           "correct": null,
           "total": null,
           "note": "Read back and fix (58 s): prezt -> present"
+        },
+        {
+          "session": 29,
+          "correct": null,
+          "total": null,
+          "note": "Read back and fix (119 s): piks -> picks, gos -> goes (fixed spelling, not tense); appls, bastget kept"
         }
       ]
     },
@@ -3815,7 +3908,14 @@
       "area": "spelling",
       "name": "Two-syllable words",
       "status": "not_checked",
-      "evidence": []
+      "evidence": [
+        {
+          "session": 29,
+          "correct": 1,
+          "total": 2,
+          "note": "Spelling two-syllable words after teaching: sunset right; picnic -> 'picnik' (right on retry)"
+        }
+      ]
     },
     "sp7": {
       "area": "spelling",
@@ -3888,6 +3988,12 @@
           "correct": 0,
           "total": 1,
           "note": "RE-CHECK 5 spelling: jumped -> 'jomped' (vowel slip, -ed right; S23 right)"
+        },
+        {
+          "session": 29,
+          "correct": 0,
+          "total": 2,
+          "note": "Spelling: jumped -> 'jump' (no -ed), hunted -> 'honted' (u -> o, as jomped in S28); both right on retry"
         }
       ]
     },

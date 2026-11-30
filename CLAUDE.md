@@ -348,3 +348,15 @@ Schedule: daily sessions.
   (ph10): teach sun·set, pic·nic, rab·bit, bas·ket; `RULE_2S` (cover half, read each part, put together); read kitten, napkin, carpet, insect, rocket,
   magnet, thunder, alien zimpot (summary `two`). Spell jumped, hunted, picnic, sunset (sp8, sp6). Quick words his, from, water, there, friend, have.
   Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, all three passages fit. progress.json next_session now points to 29.
+- Session 29 result (30 Nov, afternoon, the only session that day, 42 min): story 'The lost rabbit' read 1 cold 93% on marks (under, green, bush, basket),
+  25 wcpm; audio about 85% (Pop -> 'Pip', garden -> 'ground', basket -> 'box', hug -> 'hog'). Read 2 100%, 62 wcpm. **Beat your time:** the S28 Re-check story
+  a day later 93%, 34 wcpm (S28 cold 17): pace doubles on familiar text. Speed words 22/24 in 61 s (crate, cloak). Two-syllable words 7/8 after teaching
+  (kitten not read, insect 98 s). Writing: three sentences but present tense after "Yesterday" (picks, goes). Spelling 1/4 first try (jump, honted, picnik).
+  Questions 2/3 on first answers (one changed after ‹ Back). The zip upload carried an extra 9 KB speed-words take 1 (false start). No status changes.
+- Session 30 (training, fluency block) is built from the Session 29 page (ids `s30-`). Story "The kitten in the rain" (60 words, many two-syllable words)
+  read twice. Beat your time on the S29 rabbit story (`s30-read-rabbit-again`, summary `reread.compare_prev`). NEW **yesterday words** pick (`s30-ypick`,
+  `feedback: "wword"`, sentences said with "beep", `WTIP` "Today she picks. Yesterday she picked."; summary `ypick`) before writing. The SAME 24 speed words
+  as S29 (summary `speed.compare_prev`). Long words: rule card + 8 new words (insect, dentist, tablet, contest, goblin, velvet, plastic, alien bimtok).
+  Spell jumped, hunted, picnic, magnet. Quick words water, friend, have, people, because, once. The parent is asked to tap every slip in read 1 (meaning-
+  keeping swaps too), as the S29 audio showed more than was marked. Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, all
+  three passages fit. progress.json next_session now points to 30.
