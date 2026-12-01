@@ -369,3 +369,13 @@ Schedule: daily sessions.
   words (3rd time); long words (goblin, velvet, plastic + blanket, hiccup, button, chicken, alien flintop); new `RULE_ED` card ("we say jumpt but write ed")
   right before spelling jumped, played, rabbit, basket; quick words water, after, every, many, any, again. Tested end to end at 412×915 in headless Chrome:
   no errors, no sideways scroll, all three passages fit. progress.json next_session now points to 31. S32 = last training, Re-check 6 = S33.
+- Session 31 result (1 Dec, 18:34, the only session that day; about 35 min of work with a ~1 h 45 min break during speed words; the page was reloaded while
+  paused, so the pause was lost and `active_sec` is too long): story 'The cheeky monkey' read 1 cold 93% on marks, 24 wcpm (audio about 89%); read 2 63 wcpm.
+  Beat your time on the S30 story 20 -> 48 wcpm. **Speed words 36 s** (S30 62 s) but 21/24 (cloak 4th time, shout, chirp). Long words 8/8, all quick.
+  Writing in the past on her own again (drove, ate, went). jumped, played right after the `RULE_ED` card; rabbit -> 'rabett'. Quick words water, many, any slow.
+  Status: wr15 -> secure.
+- Session 32 (training, last before Re-check 6) is built from the Session 31 page (ids `s32-`). Story "The frog in the pond" (58 words, many -ed words)
+  read twice; beat your time on the S31 monkey story (`s32-read-zoo-again`); writing with NO yesterday-word hint; the same 24 speed words (4th time,
+  "every word right"); long words COLD, no rule card (hamster, tennis, public, cobweb, mascot, alien pidnub); spell jumped, played, rabbit, kitten cold
+  (no `RULE_ED` card); quick words water, many, any, every, after, people. Yesterday-word pick dropped (wr15 secure). Tested end to end at 412×915 in
+  headless Chrome: no errors, no sideways scroll, all three passages fit. progress.json next_session now points to 32. Next: Session 33 = Re-check 6.

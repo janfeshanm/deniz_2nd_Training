@@ -2,7 +2,7 @@
   "schema": "deniz-progress/1",
   "child": "Deniz",
   "year": 2,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "status_scale": [
     "not_checked",
     "not_yet",
@@ -10,10 +10,10 @@
     "secure"
   ],
   "next_session": {
-    "number": 31,
+    "number": 32,
     "kind": "training",
-    "title": "Training 22 – beat your time, speed words, two-syllable words, add -ed",
-    "url": "sessions/session-31.html"
+    "title": "Training 23 – beat your time, speed words, long words cold, -ed spelling",
+    "url": "sessions/session-32.html"
   },
   "sessions_completed": [
     1,
@@ -45,7 +45,8 @@
     27,
     28,
     29,
-    30
+    30,
+    31
   ],
   "history": [
     {
@@ -287,6 +288,14 @@
       "duration_min": 36,
       "feeling": "great",
       "summary": "Evening (20:54 Sydney), the second session that day (S29 at 15:13); 36 min active + 21 min of pauses (18 min during writing); felt great, proud and engaged. Story 'The kitten in the rain' (60 words) read 1 cold 95% on marks (kitten, gave), 20 wcpm; audio about 85%. Read 2 98%, 51 wcpm. Questions 3/3. Beat your time: S29 rabbit story 97%, 53 wcpm (S29 cold 25). Yesterday words 5/6 (had -> have); writing all three in the past (kicked, got, was). Speed words 22/24 in 62 s (no change; cloak, park). Long words 7/8 (goblin). Spelling 2/4 (jump, piknick). Quick words 6/6 (water 49 s). Status: sp6 not_checked -> learning."
+    },
+    {
+      "session": 31,
+      "title": "Training 22 – beat your time, speed words, two-syllable words, add -ed",
+      "date": "2026-12-01",
+      "duration_min": 35,
+      "feeling": "great",
+      "summary": "Evening (18:34 Sydney), the only session that day; about 35 min of work, with a long break of about 1 h 45 min during speed words (the page was reloaded while paused, so active time in the file is too long); felt great, proud and engaged. Story 'The cheeky monkey' (58 words) read 1 cold 93% on marks (smiled, and, picnic), 24 wcpm; audio about 89%. Read 2 98%, 63 wcpm. Questions 3/3. Beat your time: S30 kitten story 98%, 48 wcpm (S30 cold 20). Yesterday words 4/4; writing all in the past (drove, ate, went). Speed words 21/24 in 36 s (S30 62 s). Long words 8/8, all quick. After the 'add e d' card: jumped, played right; rabbit -> 'rabett'. Quick words 3/6 (water, many, any). Status: wr15 -> secure."
     }
   ],
   "skills": {
@@ -868,6 +877,12 @@
           "correct": null,
           "total": null,
           "note": "Speed words: cloak not read for the 3rd time (S28, S29, S30)"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "Speed words: cloak not read for the 4th time"
         }
       ]
     },
@@ -1281,6 +1296,12 @@
           "correct": 7,
           "total": 8,
           "note": "Two-syllable words (2nd session): insect (3 s, 98 s in S29), dentist, tablet, contest, velvet (44 s), plastic (65 s), alien bimtok (50 s) right; goblin not read. In the story kitten misread twice"
+        },
+        {
+          "session": 31,
+          "correct": 8,
+          "total": 8,
+          "note": "Two-syllable words (3rd session): goblin (3 s, not read in S30), velvet (14 s), plastic (13 s), blanket, hiccup, button, chicken, alien flintop all right and much quicker"
         }
       ]
     },
@@ -1475,6 +1496,12 @@
           "correct": 1,
           "total": 1,
           "note": "Alien bimtok read (two syllables, 50 s)"
+        },
+        {
+          "session": 31,
+          "correct": 1,
+          "total": 1,
+          "note": "Alien flintop read (two syllables)"
         }
       ]
     },
@@ -1746,6 +1773,12 @@
           "correct": 6,
           "total": 6,
           "note": "Quick words friend, people, because (2-3 s), once, have right; water read but slow (49 s)"
+        },
+        {
+          "session": 31,
+          "correct": 3,
+          "total": 6,
+          "note": "Quick words after, every, again straight away; water (45 s), many (55 s), any (31 s) not"
         }
       ]
     },
@@ -1951,6 +1984,12 @@
           "correct": 57,
           "total": 60,
           "note": "Story 'The kitten in the rain' (60 words) read 1 cold, take 1: 95% on marks (kitten twice, gave; 1 self-correction), 20 wcpm. Read 2 98%, 51 wcpm. AUDIO (whisper): had -> 'has', began -> 'begun', 'A kitten was there too' and 'a bit of muffin' lost in stalls, gave -> 'got', the last sentence broken up: about 85%"
+        },
+        {
+          "session": 31,
+          "correct": 54,
+          "total": 58,
+          "note": "Story 'The cheeky monkey' (58 words) read 1 cold, take 1: 93% on marks (smiled twice, and, picnic; 1 self-correction), 24 wcpm. Read 2 98%, 63 wcpm. AUDIO (whisper): monkeys -> 'monkey', 'Nan smiled and smiled' -> 'swimmed and smined', the last sentence (hat on and they had a picnic lunch) broken up: about 89%"
         }
       ]
     },
@@ -2114,6 +2153,12 @@
           "correct": null,
           "total": null,
           "note": "Cold story 20 wcpm (S29 25). Beat your time: the S29 rabbit story a day later 97%, 53 wcpm, 65 s (S29 cold 25, read 2 62). Speed words (same 24): 22/24 in 62 s (S29 61 s): single-word pace not moving, about 2.5 s a word"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "Cold story 24 wcpm. Beat your time: the S30 kitten story a day later 98%, 48 wcpm, 74 s (S30 cold 20). Speed words (same 24, 3rd time): 21/24 in 36 s = 35 wcpm (S30 62 s, S29 61 s): first real speed-up on single words, but 3 slips (cloak, shout, chirp; audio: crate -> 'Craig', coat -> 'code')"
         }
       ]
     },
@@ -2242,6 +2287,12 @@
           "correct": null,
           "total": null,
           "note": "Rabbit story re-read: 53 wcpm, parent: reads in phrases; audio Pop -> 'Pa', 'the big' -> 'a big', 'his box' -> 'the box'"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "Kitten story re-read: 48 wcpm, reads in phrases; audio began -> 'begun', kitten -> 'kitchen' (twice)"
         }
       ]
     },
@@ -2510,6 +2561,12 @@
           "correct": 2,
           "total": 2,
           "note": "Literal questions about 'The kitten in the rain'"
+        },
+        {
+          "session": 31,
+          "correct": 2,
+          "total": 2,
+          "note": "Literal questions about 'The cheeky monkey'"
         }
       ]
     },
@@ -2675,6 +2732,12 @@
           "correct": 1,
           "total": 1,
           "note": "Why did they run under a tent? right (re-tapped after ‹ Back, same answer)"
+        },
+        {
+          "session": 31,
+          "correct": 1,
+          "total": 1,
+          "note": "Why did Nan smile? right"
         }
       ]
     },
@@ -2876,6 +2939,12 @@
           "correct": null,
           "total": null,
           "note": "Writing: three sentences in order with the buttons, 6.5 min writing + 1.1 min fixing (an 18-min pause in the middle)"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "Writing: three sentences in order with the buttons, 8 min writing + 19 s fixing"
         }
       ]
     },
@@ -3027,6 +3096,12 @@
           "correct": null,
           "total": null,
           "note": "All three sentences with a capital and a full stop"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "All three sentences with a capital and a full stop"
         }
       ]
     },
@@ -3168,7 +3243,7 @@
     "wr15": {
       "area": "writing",
       "name": "Articles, pronouns, tense",
-      "status": "learning",
+      "status": "secure",
       "evidence": [
         {
           "session": 3,
@@ -3277,6 +3352,24 @@
           "correct": null,
           "total": null,
           "note": "Writing: 'Yesterday a boy kicked a ball in to the net. / Then he got a cup. / At the end he was happy.' All three doing words in the past (S29: picks, goes)"
+        },
+        {
+          "session": 31,
+          "correct": 4,
+          "total": 4,
+          "note": "Yesterday words that change: had, ate, made, came"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "Writing: 'Yesterday a family drove a car to the beach. / Then they ate ice cream. / At the end they went home.' All past (drove, ate, went), second session running"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "Status -> secure: yesterday words used on her own in S30 and S31 writing (kicked, got, was; drove, ate, went) and 9/10 in sentence picks"
         }
       ]
     },
@@ -3479,6 +3572,12 @@
           "correct": null,
           "total": null,
           "note": "Read back and fix: 'got copp' -> 'got a cup' (added the missing 'a' and fixed cup)"
+        },
+        {
+          "session": 31,
+          "correct": null,
+          "total": null,
+          "note": "Read back and fix: ice crim -> ice cream"
         }
       ]
     },
@@ -4013,6 +4112,12 @@
           "correct": 2,
           "total": 3,
           "note": "Spelling two-syllable words: magnet right, hunted right (u now right), picnic -> 'piknick' (S29 'picnik')"
+        },
+        {
+          "session": 31,
+          "correct": 1,
+          "total": 2,
+          "note": "Spelling two-syllable words: basket right; rabbit -> 'rabett' (right on retry)"
         }
       ]
     },
@@ -4099,6 +4204,12 @@
           "correct": 0,
           "total": 1,
           "note": "Spelling: jumped -> 'jump' again (S29 'jump', S28 'jomped'); right on retry"
+        },
+        {
+          "session": 31,
+          "correct": 2,
+          "total": 2,
+          "note": "Spelling right after the new 'add e d' card: jumped, played (jumped was 'jump' in S29, S30)"
         }
       ]
     },
