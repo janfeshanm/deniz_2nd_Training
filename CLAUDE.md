@@ -379,3 +379,13 @@ Schedule: daily sessions.
   "every word right"); long words COLD, no rule card (hamster, tennis, public, cobweb, mascot, alien pidnub); spell jumped, played, rabbit, kitten cold
   (no `RULE_ED` card); quick words water, many, any, every, after, people. Yesterday-word pick dropped (wr15 secure). Tested end to end at 412×915 in
   headless Chrome: no errors, no sideways scroll, all three passages fit. progress.json next_session now points to 32. Next: Session 33 = Re-check 6.
+- Session 32 result (2 Dec, 20:10, the only session that day, 29 min, no pauses or reloads, felt great): story 'The frog in the pond' read 1 cold 93% on marks
+  (her, away, wanted, smiled), 17 wcpm; audio about 80-85% (Kim -> 'Tim', plant -> 'pick', smiled -> 'smelt'). Read 2 100%, 47 wcpm. Beat your time on the S31
+  monkey story 24 -> 62 wcpm. Speed words 22/24 in 47 s (S31 36 s; cloak, chirp). Long words cold 5/6 (pidnub). Writing: three sentences, all past with no hint,
+  fixed fech -> fetch. Spelling cold 2/4 (played -> 'play', rabbit -> 'rabbet'). Quick words 6/6, all fast. No status changes.
+- Session 33 is **Re-check 6** (kind `recheck`), built from the Session 28 page (same steps, `check` / `single` on, ids `s33-`). Story "A cake for Gran" (level B,
+  60 words, read once); 17 new pattern words; NEW cold **long words** step (`s33-two`: cactus, problem, trumpet, absent, bandit, alien rontab; summary `two`);
+  the same four alien words; the same 19 tricky words; NEW **speed words** passage (`s33-speed`, the same 24 as S29–S32, `story: SPEED`, `q1`; summary `speed`
+  with S29–S32 compare); the same 14 spellings (`before` = her S28 answer) plus played and rabbit (`before` = S32); the same 6 hearing items; free writing about
+  a new picture (girl, cookie, dog), no frame. The passage step now takes `q1` (as in S29). Wrap-up story table compares with S28 / S23 / S8 and shows speed words.
+  Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, story fits. progress.json next_session now points to 33.

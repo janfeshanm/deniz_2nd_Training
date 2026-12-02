@@ -1,0 +1,2717 @@
+{
+  "schema": "deniz-session/1",
+  "session": 32,
+  "kind": "training",
+  "title": "Training 23 – beat your time, speed words, long words cold, -ed spelling",
+  "focus": [
+    "fl2",
+    "fl3",
+    "fl1",
+    "ph10",
+    "sp8",
+    "sp6",
+    "wr6",
+    "wr15",
+    "wr21"
+  ],
+  "started_at": "2026-12-02T09:10:05.326Z",
+  "finished_at": "2026-12-02T09:39:25.681Z",
+  "duration_sec": 1760,
+  "device": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "parent_context": {
+    "energy": "fresh",
+    "predictive_off": "yes",
+    "record": "yes",
+    "voice": "English United States (en_US)",
+    "mic_ok": true
+  },
+  "steps": [
+    {
+      "id": "s32-read-frog",
+      "skills": [
+        "fl2",
+        "fl3"
+      ],
+      "mode": "parent",
+      "started_at": "2026-12-02T09:10:23.075Z",
+      "duration_sec": 270,
+      "items": [
+        {
+          "prompt": "on",
+          "expected": "on",
+          "response": "on",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "monday",
+          "expected": "monday",
+          "response": "monday",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "kim",
+          "expected": "kim",
+          "response": "kim",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "visited",
+          "expected": "visited",
+          "response": "visited",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "her",
+          "expected": "her",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "nan",
+          "expected": "nan",
+          "response": "nan",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "nan",
+          "expected": "nan",
+          "response": "nan",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "had",
+          "expected": "had",
+          "response": "had",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "little",
+          "expected": "little",
+          "response": "little",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "garden",
+          "expected": "garden",
+          "response": "garden",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "with",
+          "expected": "with",
+          "response": "with",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "pond",
+          "expected": "pond",
+          "response": "pond",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "kim",
+          "expected": "kim",
+          "response": "kim",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "helped",
+          "expected": "helped",
+          "response": "helped",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "nan",
+          "expected": "nan",
+          "response": "nan",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "plant",
+          "expected": "plant",
+          "response": "plant",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "some",
+          "expected": "some",
+          "response": "some",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "carrots",
+          "expected": "carrots",
+          "response": "carrots",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "then",
+          "expected": "then",
+          "response": "then",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "frog",
+          "expected": "frog",
+          "response": "frog",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "jumped",
+          "expected": "jumped",
+          "response": "jumped",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "out",
+          "expected": "out",
+          "response": "out",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "of",
+          "expected": "of",
+          "response": "of",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "pond",
+          "expected": "pond",
+          "response": "pond",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "kim",
+          "expected": "kim",
+          "response": "kim",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "yelled",
+          "expected": "yelled",
+          "response": "yelled",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "dropped",
+          "expected": "dropped",
+          "response": "dropped",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "her",
+          "expected": "her",
+          "response": "her",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "bucket",
+          "expected": "bucket",
+          "response": "bucket",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "frog",
+          "expected": "frog",
+          "response": "frog",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "looked",
+          "expected": "looked",
+          "response": "looked",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "at",
+          "expected": "at",
+          "response": "at",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "kim",
+          "expected": "kim",
+          "response": "kim",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "hopped",
+          "expected": "hopped",
+          "response": "hopped",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "away",
+          "expected": "away",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "nan",
+          "expected": "nan",
+          "response": "nan",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "grinned",
+          "expected": "grinned",
+          "response": "grinned",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "it",
+          "expected": "it",
+          "response": "it",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "wanted",
+          "expected": "wanted",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "to",
+          "expected": "to",
+          "response": "to",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "say",
+          "expected": "say",
+          "response": "say",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello",
+          "response": "hello",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "she",
+          "expected": "she",
+          "response": "she",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "said",
+          "expected": "said",
+          "response": "said",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "kim",
+          "expected": "kim",
+          "response": "kim",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "smiled",
+          "expected": "smiled",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "filled",
+          "expected": "filled",
+          "response": "filled",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "bucket",
+          "expected": "bucket",
+          "response": "bucket",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "again",
+          "expected": "again",
+          "response": "again",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        }
+      ],
+      "score": {
+        "correct": 54,
+        "total": 58
+      },
+      "notes": "Story first (58 words; two-syllable Monday, little, garden, carrots, bucket, hello, again; -ed visited, helped, jumped, yelled, dropped, looked, hopped, wanted, grinned, smiled, filled). Repeated reading: read 1 (cold, scored), model read by the phone, read 2 (practised). Items are read 1.",
+      "level": "B",
+      "words": 58,
+      "errors": 4,
+      "accuracy": 93,
+      "seconds": 196,
+      "wcpm": 17,
+      "self_corrections": 2,
+      "read1": {
+        "errors": 4,
+        "words": 58,
+        "accuracy": 93,
+        "seconds": 196,
+        "wcpm": 17,
+        "self_corrections": 2,
+        "misread": [
+          "her",
+          "away",
+          "wanted",
+          "smiled"
+        ]
+      },
+      "read2": {
+        "errors": 0,
+        "words": 58,
+        "accuracy": 100,
+        "seconds": 74,
+        "wcpm": 47,
+        "self_corrections": 0,
+        "misread": []
+      },
+      "behaviours": [
+        "Reads in phrases",
+        "Sounds words out aloud first"
+      ],
+      "take": 1
+    },
+    {
+      "id": "s32-comp",
+      "skills": [
+        "co6",
+        "co7"
+      ],
+      "mode": "auto",
+      "started_at": "2026-12-02T09:21:36.068Z",
+      "duration_sec": 17,
+      "items": [
+        {
+          "prompt": "Who did Kim visit?",
+          "expected": "Her nan",
+          "response": "Her nan",
+          "correct": true,
+          "skills": [
+            "co6"
+          ],
+          "kind": "literal",
+          "modality": "reading",
+          "attempts": 1,
+          "ms": 4532,
+          "skipped": false
+        },
+        {
+          "prompt": "What jumped out of the pond?",
+          "expected": "A frog",
+          "response": "A frog",
+          "correct": true,
+          "skills": [
+            "co6"
+          ],
+          "kind": "literal",
+          "modality": "reading",
+          "attempts": 1,
+          "ms": 3242,
+          "skipped": false
+        },
+        {
+          "prompt": "Why did Kim drop her bucket?",
+          "expected": "The frog gave her a fright",
+          "response": "The frog gave her a fright",
+          "correct": true,
+          "skills": [
+            "co7"
+          ],
+          "kind": "inference",
+          "modality": "reading",
+          "attempts": 1,
+          "ms": 9369,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 3,
+        "total": 3
+      },
+      "notes": "Questions about the frog in the pond story."
+    },
+    {
+      "id": "s32-read-zoo-again",
+      "skills": [
+        "fl3",
+        "fl5"
+      ],
+      "mode": "parent",
+      "started_at": "2026-12-02T09:21:58.329Z",
+      "duration_sec": 56,
+      "items": [
+        {
+          "prompt": "last",
+          "expected": "last",
+          "response": "last",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "sunday",
+          "expected": "sunday",
+          "response": "sunday",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "sam",
+          "expected": "sam",
+          "response": "sam",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "nan",
+          "expected": "nan",
+          "response": "nan",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "went",
+          "expected": "went",
+          "response": "went",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "to",
+          "expected": "to",
+          "response": "to",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "zoo",
+          "expected": "zoo",
+          "response": "zoo",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "first",
+          "expected": "first",
+          "response": "first",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "they",
+          "expected": "they",
+          "response": "they",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "saw",
+          "expected": "saw",
+          "response": "saw",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "lion",
+          "expected": "lion",
+          "response": "lion",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "it",
+          "expected": "it",
+          "response": "it",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "was",
+          "expected": "was",
+          "response": "was",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "sleeping",
+          "expected": "sleeping",
+          "response": "sleeping",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "in",
+          "expected": "in",
+          "response": "in",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "sun",
+          "expected": "sun",
+          "response": "sun",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "then",
+          "expected": "then",
+          "response": "then",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "they",
+          "expected": "they",
+          "response": "they",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "went",
+          "expected": "went",
+          "response": "went",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "to",
+          "expected": "to",
+          "response": "to",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "see",
+          "expected": "see",
+          "response": "see",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "monkeys",
+          "expected": "monkeys",
+          "response": "monkeys",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "one",
+          "expected": "one",
+          "response": "one",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "monkey",
+          "expected": "monkey",
+          "response": "monkey",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "jumped",
+          "expected": "jumped",
+          "response": "jumped",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "up",
+          "expected": "up",
+          "response": "up",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "took",
+          "expected": "took",
+          "response": "took",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "sam's",
+          "expected": "sam's",
+          "response": "sam's",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "hat",
+          "expected": "hat",
+          "response": "hat",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "nan",
+          "expected": "nan",
+          "response": "nan",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "smiled",
+          "expected": "smiled",
+          "response": "smiled",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "smiled",
+          "expected": "smiled",
+          "response": "smiled",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "man",
+          "expected": "man",
+          "response": "man",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "at",
+          "expected": "at",
+          "response": "at",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "the",
+          "expected": "the",
+          "response": "the",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "zoo",
+          "expected": "zoo",
+          "response": "zoo",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "got",
+          "expected": "got",
+          "response": "got",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "it",
+          "expected": "it",
+          "response": "it",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "back",
+          "expected": "back",
+          "response": "back",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "sam",
+          "expected": "sam",
+          "response": "sam",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "put",
+          "expected": "put",
+          "response": "put",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "his",
+          "expected": "his",
+          "response": "his",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "hat",
+          "expected": "hat",
+          "response": "hat",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "on",
+          "expected": "on",
+          "response": "on",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "and",
+          "expected": "and",
+          "response": "and",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "they",
+          "expected": "they",
+          "response": "they",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "had",
+          "expected": "had",
+          "response": "had",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "a",
+          "expected": "a",
+          "response": "a",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "picnic",
+          "expected": "picnic",
+          "response": "picnic",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "lunch",
+          "expected": "lunch",
+          "response": "lunch",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        }
+      ],
+      "score": {
+        "correct": 58,
+        "total": 58
+      },
+      "notes": "Re-read of the S31 story the next session (familiar text, one read). S31: read 1 93% / 24 wcpm / 137 s; read 2 98% / 63 wcpm / 54 s.",
+      "level": "B",
+      "words": 58,
+      "errors": 0,
+      "accuracy": 100,
+      "seconds": 56,
+      "wcpm": 62,
+      "self_corrections": 0,
+      "read1": {
+        "errors": 0,
+        "words": 58,
+        "accuracy": 100,
+        "seconds": 56,
+        "wcpm": 62,
+        "self_corrections": 0,
+        "misread": []
+      },
+      "read2": null,
+      "behaviours": [],
+      "take": 1
+    },
+    {
+      "id": "s32-write",
+      "skills": [
+        "wr6",
+        "wr8",
+        "wr16",
+        "wr15",
+        "wr21"
+      ],
+      "mode": "writing",
+      "started_at": "2026-12-02T09:23:34.218Z",
+      "duration_sec": 372,
+      "items": [
+        {
+          "prompt": "What happened yesterday? Write three sentences: first, then, at the end. Tap Done when all three are written.",
+          "kind": "picture",
+          "pic": "👧 🐶 🌳 🎾",
+          "response": "Yesterday a girl played  fetch with her dog.\nThen they saw a big tree.\nAt the end they went home.",
+          "first_text": "Yesterday a girl played  fech with her dog.\nThen they saw a big tree.\nAt the end they went home.",
+          "edited_after_reading": true,
+          "correct": null,
+          "skills": [
+            "wr6",
+            "wr8",
+            "wr16",
+            "wr15",
+            "wr21"
+          ],
+          "attempts": 1,
+          "ms": 371815,
+          "write_ms": 319872,
+          "fix_ms": 51943,
+          "deletes": 16,
+          "fix_deletes": 0,
+          "stats": {
+            "chars": 97,
+            "words": 20,
+            "starts_with_capital": true,
+            "ends_with_punct": true,
+            "lowercase_i": 0,
+            "magic_e_words": [
+              "home"
+            ],
+            "starts_with_given": true,
+            "joining_words": [
+              "then"
+            ],
+            "comma_without_space": 0
+          },
+          "first_stats": {
+            "chars": 96,
+            "words": 20,
+            "starts_with_capital": true,
+            "ends_with_punct": true,
+            "lowercase_i": 0,
+            "magic_e_words": [
+              "home"
+            ],
+            "starts_with_given": true,
+            "joining_words": [
+              "then"
+            ],
+            "comma_without_space": 0
+          },
+          "used_then_btn": true,
+          "used_end_btn": true,
+          "nudged_at": null,
+          "skipped": false
+        }
+      ],
+      "score": null,
+      "notes": "Three sentences about yesterday ('Yesterday' given, ➕ Then, ➕ At the end), no yesterday-word hint; Done asks once for more if fewer than 3; then read back and find one word to fix (first_text kept)."
+    },
+    {
+      "id": "s32-speed",
+      "skills": [
+        "fl1",
+        "fl3"
+      ],
+      "mode": "parent",
+      "started_at": "2026-12-02T09:29:57.620Z",
+      "duration_sec": 47,
+      "items": [
+        {
+          "prompt": "crate",
+          "expected": "crate",
+          "response": "crate",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "cloak",
+          "expected": "cloak",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "far",
+          "expected": "far",
+          "response": "far",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "star",
+          "expected": "star",
+          "response": "star",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "sheep",
+          "expected": "sheep",
+          "response": "sheep",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "rain",
+          "expected": "rain",
+          "response": "rain",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "night",
+          "expected": "night",
+          "response": "night",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "boat",
+          "expected": "boat",
+          "response": "boat",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "girl",
+          "expected": "girl",
+          "response": "girl",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "turn",
+          "expected": "turn",
+          "response": "turn",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "shout",
+          "expected": "shout",
+          "response": "shout",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "cake",
+          "expected": "cake",
+          "response": "cake",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "bike",
+          "expected": "bike",
+          "response": "bike",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "home",
+          "expected": "home",
+          "response": "home",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "green",
+          "expected": "green",
+          "response": "green",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "play",
+          "expected": "play",
+          "response": "play",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "storm",
+          "expected": "storm",
+          "response": "storm",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "coat",
+          "expected": "coat",
+          "response": "coat",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "chirp",
+          "expected": "chirp",
+          "response": "misread",
+          "correct": false,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "light",
+          "expected": "light",
+          "response": "light",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "seat",
+          "expected": "seat",
+          "response": "seat",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "down",
+          "expected": "down",
+          "response": "down",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "park",
+          "expected": "park",
+          "response": "park",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        },
+        {
+          "prompt": "from",
+          "expected": "from",
+          "response": "from",
+          "correct": true,
+          "attempts": 1,
+          "ms": null,
+          "skipped": false,
+          "skills": [
+            "fl2"
+          ]
+        }
+      ],
+      "score": {
+        "correct": 22,
+        "total": 24
+      },
+      "notes": "Speed words: the same 24 as S29–S31, read once and timed. S29 22/24 61 s; S30 22/24 62 s; S31 21/24 36 s (cloak, shout, chirp).",
+      "level": "words",
+      "words": 24,
+      "errors": 2,
+      "accuracy": 92,
+      "seconds": 47,
+      "wcpm": 28,
+      "self_corrections": 0,
+      "read1": {
+        "errors": 2,
+        "words": 24,
+        "accuracy": 92,
+        "seconds": 47,
+        "wcpm": 28,
+        "self_corrections": 0,
+        "misread": [
+          "cloak",
+          "chirp"
+        ]
+      },
+      "read2": null,
+      "behaviours": [],
+      "take": 1
+    },
+    {
+      "id": "s32-two",
+      "skills": [
+        "ph10",
+        "ph12"
+      ],
+      "mode": "parent",
+      "started_at": "2026-12-02T09:31:49.827Z",
+      "duration_sec": 140,
+      "items": [
+        {
+          "prompt": "hamster",
+          "expected": "hamster",
+          "response": "hamster",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "2syl",
+          "skills": [
+            "ph10"
+          ],
+          "attempts": 1,
+          "ms": 28904,
+          "skipped": false
+        },
+        {
+          "prompt": "tennis",
+          "expected": "tennis",
+          "response": "tennis",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "2syl",
+          "skills": [
+            "ph10"
+          ],
+          "attempts": 1,
+          "ms": 16359,
+          "skipped": false
+        },
+        {
+          "prompt": "public",
+          "expected": "public",
+          "response": "public",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "2syl",
+          "skills": [
+            "ph10"
+          ],
+          "attempts": 1,
+          "ms": 23187,
+          "skipped": false
+        },
+        {
+          "prompt": "cobweb",
+          "expected": "cobweb",
+          "response": "cobweb",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "2syl",
+          "skills": [
+            "ph10"
+          ],
+          "attempts": 1,
+          "ms": 20804,
+          "skipped": false
+        },
+        {
+          "prompt": "mascot",
+          "expected": "mascot",
+          "response": "mascot",
+          "correct": true,
+          "nonsense": false,
+          "gpc": "2syl",
+          "skills": [
+            "ph10"
+          ],
+          "attempts": 1,
+          "ms": 14994,
+          "skipped": false
+        },
+        {
+          "prompt": "pidnub",
+          "expected": "pidnub",
+          "response": null,
+          "correct": false,
+          "nonsense": true,
+          "gpc": "2syl",
+          "skills": [
+            "ph12"
+          ],
+          "attempts": 1,
+          "ms": 36121,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 5,
+        "total": 6
+      },
+      "notes": "Two-syllable words, cold (no rule first): hamster, tennis, public, cobweb, mascot, alien pidnub (say pid-nub). Parent-scored, first try."
+    },
+    {
+      "id": "s32-spell",
+      "skills": [
+        "sp8",
+        "sp6"
+      ],
+      "mode": "auto",
+      "started_at": "2026-12-02T09:34:23.681Z",
+      "duration_sec": 213,
+      "items": [
+        {
+          "prompt": "jumped",
+          "sentence": "She jumped up.",
+          "expected": "jumped",
+          "response": "jumped",
+          "correct": true,
+          "before": null,
+          "skills": [
+            "sp8"
+          ],
+          "attempts": 1,
+          "ms": 12948,
+          "deletes": 0,
+          "skipped": false
+        },
+        {
+          "prompt": "played",
+          "sentence": "We played in the park.",
+          "expected": "played",
+          "response": "play",
+          "correct": false,
+          "retry_response": "played",
+          "retry_correct": true,
+          "used_ck": false,
+          "skills": [
+            "sp8"
+          ],
+          "attempts": 2,
+          "ms": 29217,
+          "deletes": 0,
+          "skipped": false
+        },
+        {
+          "prompt": "rabbit",
+          "sentence": "The rabbit is in the box.",
+          "expected": "rabbit",
+          "response": "rabbet",
+          "correct": false,
+          "retry_response": "rabbit",
+          "retry_correct": true,
+          "used_ck": false,
+          "skills": [
+            "sp6"
+          ],
+          "attempts": 2,
+          "ms": 55703,
+          "deletes": 2,
+          "skipped": false
+        },
+        {
+          "prompt": "kitten",
+          "sentence": "The kitten is small.",
+          "expected": "kitten",
+          "response": "kitten",
+          "correct": true,
+          "before": null,
+          "skills": [
+            "sp6"
+          ],
+          "attempts": 1,
+          "ms": 114863,
+          "deletes": 8,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 2,
+        "total": 4
+      },
+      "notes": "Cold, no 'add e d' card: jumped, played (right in S31 after the card), rabbit ('rabett' in S31), kitten. First try scored; retry kept separately."
+    },
+    {
+      "id": "s32-quick",
+      "skills": [
+        "fl1"
+      ],
+      "mode": "parent",
+      "started_at": "2026-12-02T09:37:59.035Z",
+      "duration_sec": 30,
+      "items": [
+        {
+          "prompt": "water",
+          "expected": "water",
+          "response": "water",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 3450,
+          "skipped": false
+        },
+        {
+          "prompt": "many",
+          "expected": "many",
+          "response": "many",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 6087,
+          "skipped": false
+        },
+        {
+          "prompt": "any",
+          "expected": "any",
+          "response": "any",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 6861,
+          "skipped": false
+        },
+        {
+          "prompt": "every",
+          "expected": "every",
+          "response": "every",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 6385,
+          "skipped": false
+        },
+        {
+          "prompt": "after",
+          "expected": "after",
+          "response": "after",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 5365,
+          "skipped": false
+        },
+        {
+          "prompt": "people",
+          "expected": "people",
+          "response": "people",
+          "correct": true,
+          "nonsense": false,
+          "gpc": null,
+          "skills": [
+            "fl1"
+          ],
+          "attempts": 1,
+          "ms": 2258,
+          "skipped": false
+        }
+      ],
+      "score": {
+        "correct": 6,
+        "total": 6
+      },
+      "notes": "Common words: water (45 s in S31), many (55 s), any (31 s), every, after, people: ✓ = read straight away."
+    }
+  ],
+  "child_feeling": "great",
+  "parent_note": "",
+  "observations": [
+    "Read the story only once before the timer",
+    "Beat her time on the monkey story",
+    "Split long words into two parts",
+    "Found and fixed something in her writing",
+    "Put a doing word in each sentence",
+    "Read the phrases smoothly",
+    "Read the story in phrases",
+    "Said the sounds while typing",
+    "Found letters faster on the keyboard",
+    "Proud and engaged"
+  ],
+  "summary": {
+    "story": {
+      "read1": {
+        "errors": 4,
+        "words": 58,
+        "accuracy": 93,
+        "seconds": 196,
+        "wcpm": 17,
+        "self_corrections": 2,
+        "misread": [
+          "her",
+          "away",
+          "wanted",
+          "smiled"
+        ]
+      },
+      "read2": {
+        "errors": 0,
+        "words": 58,
+        "accuracy": 100,
+        "seconds": 74,
+        "wcpm": 47,
+        "self_corrections": 0,
+        "misread": []
+      },
+      "behaviours": [
+        "Reads in phrases",
+        "Sounds words out aloud first"
+      ],
+      "take": 1,
+      "takes_started": 1,
+      "reads_logged": 2,
+      "first_ever_read": {
+        "step": "s32-read-frog",
+        "take": 1,
+        "n": 1,
+        "at": "2026-12-02T09:15:03.293Z",
+        "errors": 4,
+        "words": 58,
+        "accuracy": 93,
+        "seconds": 196,
+        "wcpm": 17,
+        "self_corrections": 2,
+        "misread": [
+          "her",
+          "away",
+          "wanted",
+          "smiled"
+        ]
+      },
+      "gain_wcpm": 30
+    },
+    "comp": {
+      "correct": 3,
+      "total": 3,
+      "pct": 100
+    },
+    "writing": {
+      "text": "Yesterday a girl played  fetch with her dog.\nThen they saw a big tree.\nAt the end they went home.",
+      "first_text": "Yesterday a girl played  fech with her dog.\nThen they saw a big tree.\nAt the end they went home.",
+      "edited_after_reading": true,
+      "write_ms": 319872,
+      "fix_ms": 51943,
+      "stats": {
+        "chars": 97,
+        "words": 20,
+        "starts_with_capital": true,
+        "ends_with_punct": true,
+        "lowercase_i": 0,
+        "magic_e_words": [
+          "home"
+        ],
+        "starts_with_given": true,
+        "joining_words": [
+          "then"
+        ],
+        "comma_without_space": 0
+      },
+      "ms": 371815,
+      "used_then_btn": true,
+      "used_end_btn": true,
+      "sentences": [
+        "Yesterday a girl played  fetch with her dog.",
+        "Then they saw a big tree.",
+        "At the end they went home."
+      ],
+      "with_capital": 3,
+      "with_end_mark": 3
+    },
+    "reread": {
+      "errors": 0,
+      "words": 58,
+      "accuracy": 100,
+      "seconds": 56,
+      "wcpm": 62,
+      "self_corrections": 0,
+      "misread": [],
+      "compare_prev": {
+        "read1": {
+          "accuracy": 93,
+          "wcpm": 24,
+          "seconds": 137
+        },
+        "read2": {
+          "accuracy": 98,
+          "wcpm": 63,
+          "seconds": 54
+        }
+      }
+    },
+    "speed": {
+      "errors": 2,
+      "words": 24,
+      "accuracy": 92,
+      "seconds": 47,
+      "wcpm": 28,
+      "self_corrections": 0,
+      "misread": [
+        "cloak",
+        "chirp"
+      ],
+      "compare_prev": {
+        "correct": 21,
+        "words": 24,
+        "seconds": 36,
+        "wcpm": 35,
+        "s30": {
+          "correct": 22,
+          "seconds": 62
+        },
+        "s29": {
+          "correct": 22,
+          "seconds": 61
+        }
+      }
+    },
+    "two": {
+      "correct": 5,
+      "total": 6,
+      "pct": 83,
+      "misread": [
+        "pidnub"
+      ]
+    },
+    "spell": {
+      "correct": 2,
+      "total": 4,
+      "pct": 50,
+      "misspelt": [
+        {
+          "expected": "played",
+          "response": "play",
+          "retry": "played",
+          "retry_correct": true
+        },
+        {
+          "expected": "rabbit",
+          "response": "rabbet",
+          "retry": "rabbit",
+          "retry_correct": true
+        }
+      ]
+    },
+    "spell_after": {
+      "correct": 4,
+      "total": 4,
+      "pct": 100
+    },
+    "quick": {
+      "correct": 6,
+      "total": 6,
+      "pct": 100,
+      "not_yet": [],
+      "slow": [
+        "many 6s",
+        "any 7s",
+        "every 6s",
+        "after 5s"
+      ]
+    },
+    "flags": [
+      "Voice used: English United States (en_US).",
+      "Story pace 17 → 47 words per minute after listening (+30).",
+      "Monkey story again: 100%, 62 words per minute, 56 s (S31 read 1: 24 wcpm, 137 s; read 2: 63 wcpm, 54 s).",
+      "Speed words: 22/24 right, 47 s, 28 words per minute (S31: 21/24, 36 s; S30: 22/24, 62 s; S29: 22/24, 61 s). Not yet: cloak, chirp.",
+      "Long words not yet: pidnub.",
+      "Read back and fix: she changed her writing (52 s).",
+      "Writing: 3 sentence(s), 3 with a capital, 3 with an end mark, 372 s."
+    ],
+    "suggested_progress": {
+      "fl2": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 134,
+        "total": 140,
+        "pct": 96
+      },
+      "co6": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 2,
+        "total": 2,
+        "pct": 100
+      },
+      "co7": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 1,
+        "total": 1,
+        "pct": 100
+      },
+      "ph10": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 5,
+        "total": 5,
+        "pct": 100
+      },
+      "ph12": {
+        "status": "not_yet",
+        "likely_secure": false,
+        "correct": 0,
+        "total": 1,
+        "pct": 0
+      },
+      "sp8": {
+        "status": "learning",
+        "likely_secure": false,
+        "correct": 1,
+        "total": 2,
+        "pct": 50
+      },
+      "sp6": {
+        "status": "learning",
+        "likely_secure": false,
+        "correct": 1,
+        "total": 2,
+        "pct": 50
+      },
+      "fl1": {
+        "status": "learning",
+        "likely_secure": true,
+        "correct": 6,
+        "total": 6,
+        "pct": 100
+      }
+    },
+    "evidence": [
+      {
+        "skill": "fl2",
+        "session": 32,
+        "step": "s32-read-frog",
+        "correct": 54,
+        "total": 58,
+        "note": "Story first (58 words; two-syllable Monday, little, garden, carrots, bucket, hello, again; -ed visited, helped, jumped, yelled, dropped, looked, hopped, wanted, grinned, smiled, filled). Repeated reading: read 1 (cold, scored), model read by the phone, read 2 (practised). Items are read 1."
+      },
+      {
+        "skill": "co6",
+        "session": 32,
+        "step": "s32-comp",
+        "correct": 2,
+        "total": 2,
+        "note": "Questions about the frog in the pond story."
+      },
+      {
+        "skill": "co7",
+        "session": 32,
+        "step": "s32-comp",
+        "correct": 1,
+        "total": 1,
+        "note": "Questions about the frog in the pond story."
+      },
+      {
+        "skill": "fl2",
+        "session": 32,
+        "step": "s32-read-zoo-again",
+        "correct": 58,
+        "total": 58,
+        "note": "Re-read of the S31 story the next session (familiar text, one read). S31: read 1 93% / 24 wcpm / 137 s; read 2 98% / 63 wcpm / 54 s."
+      },
+      {
+        "skill": "fl2",
+        "session": 32,
+        "step": "s32-speed",
+        "correct": 22,
+        "total": 24,
+        "note": "Speed words: the same 24 as S29–S31, read once and timed. S29 22/24 61 s; S30 22/24 62 s; S31 21/24 36 s (cloak, shout, chirp)."
+      },
+      {
+        "skill": "ph10",
+        "session": 32,
+        "step": "s32-two",
+        "correct": 5,
+        "total": 5,
+        "note": "Two-syllable words, cold (no rule first): hamster, tennis, public, cobweb, mascot, alien pidnub (say pid-nub). Parent-scored, first try."
+      },
+      {
+        "skill": "ph12",
+        "session": 32,
+        "step": "s32-two",
+        "correct": 0,
+        "total": 1,
+        "note": "Two-syllable words, cold (no rule first): hamster, tennis, public, cobweb, mascot, alien pidnub (say pid-nub). Parent-scored, first try."
+      },
+      {
+        "skill": "sp8",
+        "session": 32,
+        "step": "s32-spell",
+        "correct": 1,
+        "total": 2,
+        "note": "Cold, no 'add e d' card: jumped, played (right in S31 after the card), rabbit ('rabett' in S31), kitten. First try scored; retry kept separately."
+      },
+      {
+        "skill": "sp6",
+        "session": 32,
+        "step": "s32-spell",
+        "correct": 1,
+        "total": 2,
+        "note": "Cold, no 'add e d' card: jumped, played (right in S31 after the card), rabbit ('rabett' in S31), kitten. First try scored; retry kept separately."
+      },
+      {
+        "skill": "fl1",
+        "session": 32,
+        "step": "s32-quick",
+        "correct": 6,
+        "total": 6,
+        "note": "Common words: water (45 s in S31), many (55 s), any (31 s), every, after, people: ✓ = read straight away."
+      }
+    ],
+    "caveat": "Training session: scores are first tries. Scores are the answers standing at the end; anything replaced after Back, every story take, pauses and reloads are in attempt_history. Judge with that in mind."
+  },
+  "recordings": [
+    {
+      "step": "s32-read-frog",
+      "take": 1,
+      "read": 1,
+      "scored": true,
+      "at": "2026-12-02T09:14:06.012Z",
+      "file": "session-32-read-frog-take1-1.webm",
+      "seconds": 196,
+      "mime": "audio/webm;codecs=opus",
+      "bytes": 1572977
+    },
+    {
+      "step": "s32-read-frog",
+      "take": 1,
+      "read": 2,
+      "scored": true,
+      "at": "2026-12-02T09:21:13.191Z",
+      "file": "session-32-read-frog-take1-2.webm",
+      "seconds": 74,
+      "mime": "audio/webm;codecs=opus",
+      "bytes": 895531
+    },
+    {
+      "step": "s32-read-zoo-again",
+      "take": 1,
+      "read": 1,
+      "scored": true,
+      "at": "2026-12-02T09:23:17.870Z",
+      "file": "session-32-read-zoo-again-take1-1.webm",
+      "seconds": 56,
+      "mime": "audio/webm;codecs=opus",
+      "bytes": 673211
+    },
+    {
+      "step": "s32-speed",
+      "take": 1,
+      "read": 1,
+      "scored": true,
+      "at": "2026-12-02T09:31:22.141Z",
+      "file": "session-32-speed-take1-1.webm",
+      "seconds": 47,
+      "mime": "audio/webm;codecs=opus",
+      "bytes": 639063
+    }
+  ],
+  "paused_sec": 0,
+  "active_sec": 1760,
+  "attempt_history": {
+    "pauses": [],
+    "page_loads": [],
+    "redone_after_back": [],
+    "story_reads": [
+      {
+        "step": "s32-read-frog",
+        "take": 1,
+        "n": 1,
+        "at": "2026-12-02T09:15:03.293Z",
+        "errors": 4,
+        "words": 58,
+        "accuracy": 93,
+        "seconds": 196,
+        "wcpm": 17,
+        "self_corrections": 2,
+        "misread": [
+          "her",
+          "away",
+          "wanted",
+          "smiled"
+        ]
+      },
+      {
+        "step": "s32-read-frog",
+        "take": 1,
+        "n": 2,
+        "at": "2026-12-02T09:21:35.414Z",
+        "errors": 0,
+        "words": 58,
+        "accuracy": 100,
+        "seconds": 74,
+        "wcpm": 47,
+        "self_corrections": 0,
+        "misread": []
+      },
+      {
+        "step": "s32-read-zoo-again",
+        "take": 1,
+        "n": 1,
+        "at": "2026-12-02T09:23:23.885Z",
+        "errors": 0,
+        "words": 58,
+        "accuracy": 100,
+        "seconds": 56,
+        "wcpm": 62,
+        "self_corrections": 0,
+        "misread": []
+      },
+      {
+        "step": "s32-speed",
+        "take": 1,
+        "n": 1,
+        "at": "2026-12-02T09:31:44.598Z",
+        "errors": 2,
+        "words": 24,
+        "accuracy": 92,
+        "seconds": 47,
+        "wcpm": 28,
+        "self_corrections": 0,
+        "misread": [
+          "cloak",
+          "chirp"
+        ]
+      }
+    ],
+    "story_takes": {
+      "s32-read-frog": 1,
+      "s32-read-zoo-again": 1,
+      "s32-speed": 1
+    },
+    "earlier_tries_before_start_over": []
+  }
+}

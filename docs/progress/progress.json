@@ -2,7 +2,7 @@
   "schema": "deniz-progress/1",
   "child": "Deniz",
   "year": 2,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "status_scale": [
     "not_checked",
     "not_yet",
@@ -10,10 +10,10 @@
     "secure"
   ],
   "next_session": {
-    "number": 32,
-    "kind": "training",
-    "title": "Training 23 – beat your time, speed words, long words cold, -ed spelling",
-    "url": "sessions/session-32.html"
+    "number": 33,
+    "kind": "recheck",
+    "title": "Re-check 6 – everything so far (compare with Sessions 8, 13, 18, 23 and 28)",
+    "url": "sessions/session-33.html"
   },
   "sessions_completed": [
     1,
@@ -46,7 +46,8 @@
     28,
     29,
     30,
-    31
+    31,
+    32
   ],
   "history": [
     {
@@ -296,6 +297,14 @@
       "duration_min": 35,
       "feeling": "great",
       "summary": "Evening (18:34 Sydney), the only session that day; about 35 min of work, with a long break of about 1 h 45 min during speed words (the page was reloaded while paused, so active time in the file is too long); felt great, proud and engaged. Story 'The cheeky monkey' (58 words) read 1 cold 93% on marks (smiled, and, picnic), 24 wcpm; audio about 89%. Read 2 98%, 63 wcpm. Questions 3/3. Beat your time: S30 kitten story 98%, 48 wcpm (S30 cold 20). Yesterday words 4/4; writing all in the past (drove, ate, went). Speed words 21/24 in 36 s (S30 62 s). Long words 8/8, all quick. After the 'add e d' card: jumped, played right; rabbit -> 'rabett'. Quick words 3/6 (water, many, any). Status: wr15 -> secure."
+    },
+    {
+      "session": 32,
+      "title": "Training 23 – beat your time, speed words, long words cold, -ed spelling",
+      "date": "2026-12-02",
+      "duration_min": 29,
+      "feeling": "great",
+      "summary": "Evening (20:10 Sydney), the only session that day, 29 min, no pauses or reloads; felt great. Story 'The frog in the pond' (58 words) read 1 cold 93% on marks, 17 wcpm (audio about 80-85%); read 2 100%, 47 wcpm. Questions 3/3. Beat your time: S31 monkey story 100%, 62 wcpm (S31 cold 24). Writing: three sentences, all past, no hint; fixed fech -> fetch. Speed words 22/24 in 47 s (cloak, chirp). Long words cold 5/6 (pidnub). Spelling cold 2/4 (played -> 'play', rabbit -> 'rabbet'). Quick words 6/6, all fast. No status changes."
     }
   ],
   "skills": {
@@ -1302,6 +1311,12 @@
           "correct": 8,
           "total": 8,
           "note": "Two-syllable words (3rd session): goblin (3 s, not read in S30), velvet (14 s), plastic (13 s), blanket, hiccup, button, chicken, alien flintop all right and much quicker"
+        },
+        {
+          "session": 32,
+          "correct": 5,
+          "total": 6,
+          "note": "Two-syllable words COLD, no rule card: hamster (29 s), tennis, public, cobweb, mascot right; alien pidnub not read"
         }
       ]
     },
@@ -1502,6 +1517,12 @@
           "correct": 1,
           "total": 1,
           "note": "Alien flintop read (two syllables)"
+        },
+        {
+          "session": 32,
+          "correct": 0,
+          "total": 1,
+          "note": "Made-up two-syllable word pidnub not read"
         }
       ]
     },
@@ -1779,6 +1800,12 @@
           "correct": 3,
           "total": 6,
           "note": "Quick words after, every, again straight away; water (45 s), many (55 s), any (31 s) not"
+        },
+        {
+          "session": 32,
+          "correct": 6,
+          "total": 6,
+          "note": "Quick words water, many, any, every, after, people all straight away (water 3 s, many 6 s, any 7 s; S31 45, 55, 31 s)"
         }
       ]
     },
@@ -1990,6 +2017,12 @@
           "correct": 54,
           "total": 58,
           "note": "Story 'The cheeky monkey' (58 words) read 1 cold, take 1: 93% on marks (smiled twice, and, picnic; 1 self-correction), 24 wcpm. Read 2 98%, 63 wcpm. AUDIO (whisper): monkeys -> 'monkey', 'Nan smiled and smiled' -> 'swimmed and smined', the last sentence (hat on and they had a picnic lunch) broken up: about 89%"
+        },
+        {
+          "session": 32,
+          "correct": 54,
+          "total": 58,
+          "note": "Story 'The frog in the pond' (58 words) read 1 cold, take 1: 93% on marks (her, away, wanted, smiled; 2 self-corrections), 17 wcpm, 196 s. Read 2 100%, 47 wcpm. AUDIO (whisper): about 80-85% (Kim -> 'Tim', nan -> 'man', plant -> 'pick', her -> 'his', smiled -> 'smelt', filled -> 'failed', 'hopped away' lost)"
         }
       ]
     },
@@ -2159,6 +2192,12 @@
           "correct": null,
           "total": null,
           "note": "Cold story 24 wcpm. Beat your time: the S30 kitten story a day later 98%, 48 wcpm, 74 s (S30 cold 20). Speed words (same 24, 3rd time): 21/24 in 36 s = 35 wcpm (S30 62 s, S29 61 s): first real speed-up on single words, but 3 slips (cloak, shout, chirp; audio: crate -> 'Craig', coat -> 'code')"
+        },
+        {
+          "session": 32,
+          "correct": null,
+          "total": null,
+          "note": "Cold story 17 wcpm. Beat your time: the S31 monkey story a day later 100%, 62 wcpm, 56 s (S31 cold 24). Speed words (same 24, 4th time): 22/24 in 47 s (S31 36 s, S30 62, S29 61); cloak, chirp not read"
         }
       ]
     },
@@ -2567,6 +2606,12 @@
           "correct": 2,
           "total": 2,
           "note": "Literal questions about 'The cheeky monkey'"
+        },
+        {
+          "session": 32,
+          "correct": 2,
+          "total": 2,
+          "note": "Literal questions about 'The frog in the pond'"
         }
       ]
     },
@@ -2738,6 +2783,12 @@
           "correct": 1,
           "total": 1,
           "note": "Why did Nan smile? right"
+        },
+        {
+          "session": 32,
+          "correct": 1,
+          "total": 1,
+          "note": "Inference question about 'The frog in the pond'"
         }
       ]
     },
@@ -2945,6 +2996,12 @@
           "correct": null,
           "total": null,
           "note": "Writing: three sentences in order with the buttons, 8 min writing + 19 s fixing"
+        },
+        {
+          "session": 32,
+          "correct": null,
+          "total": null,
+          "note": "Three sentences with the buttons: 'Yesterday a girl played fetch with her dog. Then they saw a big tree. At the end they went home.' 5.3 min"
         }
       ]
     },
@@ -3370,6 +3427,12 @@
           "correct": null,
           "total": null,
           "note": "Status -> secure: yesterday words used on her own in S30 and S31 writing (kicked, got, was; drove, ate, went) and 9/10 in sentence picks"
+        },
+        {
+          "session": 32,
+          "correct": null,
+          "total": null,
+          "note": "Writing all in the past with no yesterday-word hint (played, saw, went)"
         }
       ]
     },
@@ -3578,6 +3641,12 @@
           "correct": null,
           "total": null,
           "note": "Read back and fix: ice crim -> ice cream"
+        },
+        {
+          "session": 32,
+          "correct": null,
+          "total": null,
+          "note": "Read back and fix: fech -> fetch"
         }
       ]
     },
@@ -4118,6 +4187,12 @@
           "correct": 1,
           "total": 2,
           "note": "Spelling two-syllable words: basket right; rabbit -> 'rabett' (right on retry)"
+        },
+        {
+          "session": 32,
+          "correct": 1,
+          "total": 2,
+          "note": "Cold spelling: kitten right; rabbit -> 'rabbet'"
         }
       ]
     },
@@ -4210,6 +4285,12 @@
           "correct": 2,
           "total": 2,
           "note": "Spelling right after the new 'add e d' card: jumped, played (jumped was 'jump' in S29, S30)"
+        },
+        {
+          "session": 32,
+          "correct": 1,
+          "total": 2,
+          "note": "Cold spelling, no 'add e d' card: jumped right; played -> 'play'"
         }
       ]
     },
