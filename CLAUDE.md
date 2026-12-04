@@ -389,3 +389,13 @@ Schedule: daily sessions.
   with S29–S32 compare); the same 14 spellings (`before` = her S28 answer) plus played and rabbit (`before` = S32); the same 6 hearing items; free writing about
   a new picture (girl, cookie, dog), no frame. The passage step now takes `q1` (as in S29). Wrap-up story table compares with S28 / S23 / S8 and shows speed words.
   Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, story fits. progress.json next_session now points to 33.
+- Session 33 result (Re-check 6, 5 Dec, 09:54, own day, 37 min, felt great): cold story 'A cake for Gran' 92% on marks (milk, kitchen, when, cut, best), 19 wcpm,
+  word by word (audio about 80%: Gran -> 'grand', hot -> 'pot', hug -> 'cup'). New words 17/17, long words 6/6 but slow (bandit 118 s), alien 4/4, tricky 19/19,
+  speed words 22/24 in 58 s, spelling 15/16 and same 10: 10/10 (rabbit -> 'rabbet' a 3rd time), by ear 6/6. Free writing: 2 sentences, the second did not make
+  sense ("And the girl ate the dog."). Status: ph3, sp1 -> secure. Note: the story step id is `s33-read-kite` although the story is the cake one.
+- Session 34 (training) is built from the Session 32 page (ids `s34-`). Story "The sock puppet" (54 words, her S33 slips milk, when, cut, soon, kitchen, hug, best)
+  read twice; beat your time on the S33 Re-check story (`s34-read-cake-again`, `compare_prev` S33 read once); writing with read back and "does it make sense?"
+  in the intro; the same 24 speed words (6th time); long words cold (helmet, wombat, sandal, tinsel, pocket, alien dinsop); NEW `RULE_DBL` card ("two letters
+  in the middle": rab·bit, kit·ten, pup·pet) right before spelling rabbit, kitten, puppet, button (sp6); quick words when, could, there, here, what, many.
+  Tested end to end at 412×915 in headless Chrome: no errors, no sideways scroll, all passages fit. progress.json next_session now points to 34.
+  Next re-check = Session 38.

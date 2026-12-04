@@ -2,7 +2,7 @@
   "schema": "deniz-progress/1",
   "child": "Deniz",
   "year": 2,
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "status_scale": [
     "not_checked",
     "not_yet",
@@ -10,10 +10,10 @@
     "secure"
   ],
   "next_session": {
-    "number": 33,
-    "kind": "recheck",
-    "title": "Re-check 6 – everything so far (compare with Sessions 8, 13, 18, 23 and 28)",
-    "url": "sessions/session-33.html"
+    "number": 34,
+    "kind": "training",
+    "title": "Training 24 – beat your time, speed words, long words, two letters in the middle",
+    "url": "sessions/session-34.html"
   },
   "sessions_completed": [
     1,
@@ -47,7 +47,8 @@
     29,
     30,
     31,
-    32
+    32,
+    33
   ],
   "history": [
     {
@@ -305,6 +306,14 @@
       "duration_min": 29,
       "feeling": "great",
       "summary": "Evening (20:10 Sydney), the only session that day, 29 min, no pauses or reloads; felt great. Story 'The frog in the pond' (58 words) read 1 cold 93% on marks, 17 wcpm (audio about 80-85%); read 2 100%, 47 wcpm. Questions 3/3. Beat your time: S31 monkey story 100%, 62 wcpm (S31 cold 24). Writing: three sentences, all past, no hint; fixed fech -> fetch. Speed words 22/24 in 47 s (cloak, chirp). Long words cold 5/6 (pidnub). Spelling cold 2/4 (played -> 'play', rabbit -> 'rabbet'). Quick words 6/6, all fast. No status changes."
+    },
+    {
+      "session": 33,
+      "title": "Re-check 6 – everything so far (compare with Sessions 8, 13, 18, 23 and 28)",
+      "date": "2026-12-05",
+      "duration_min": 37,
+      "feeling": "great",
+      "summary": "Morning (09:54 Sydney, 5 Dec), own day, 37 min, no pauses or reloads; felt great, proud and engaged. Cold story 'A cake for Gran' 92% on marks (milk, kitchen, when, cut, best), 19 wcpm, word by word; audio about 80%. Questions 3/3. New words 17/17, long words 6/6 (slow: absent 68 s, bandit 118 s), alien 4/4, tricky 19/19 (first 12: 12/12), speed words 22/24 in 58 s (shout, chirp), spelling 15/16 and same 10: 10/10 (jumped, played right; rabbit -> 'rabbet'), by ear 6/6. Free writing: 2 sentences with capitals and full stops, but the second did not make sense ('And the girl ate the dog.'). Status: ph3, sp1 -> secure."
     }
   ],
   "skills": {
@@ -468,6 +477,12 @@
           "correct": 4,
           "total": 4,
           "note": "RE-CHECK 5 by ear: bug, cap, hut, mud right"
+        },
+        {
+          "session": 33,
+          "correct": 4,
+          "total": 4,
+          "note": "Re-check 6 by ear: bug, cap, hut, mud right (quick)"
         }
       ]
     },
@@ -493,7 +508,7 @@
     "ph3": {
       "area": "phonics",
       "name": "Words with consonant blends",
-      "status": "learning",
+      "status": "secure",
       "evidence": [
         {
           "session": 1,
@@ -542,6 +557,12 @@
           "correct": 1,
           "total": 1,
           "note": "RE-CHECK 5 new word: plump right"
+        },
+        {
+          "session": 33,
+          "correct": 1,
+          "total": 1,
+          "note": "Re-check 6: blunt. Status -> secure: short-vowel blend words right in every re-check (S18, S23, S28, S33)"
         }
       ]
     },
@@ -651,6 +672,12 @@
           "correct": null,
           "total": null,
           "note": "Speed words: crate not read again (S28 too)"
+        },
+        {
+          "session": 33,
+          "correct": 3,
+          "total": 3,
+          "note": "Re-check 6: blaze, spine, stove (spine 26 s)"
         }
       ]
     },
@@ -892,6 +919,18 @@
           "correct": null,
           "total": null,
           "note": "Speed words: cloak not read for the 4th time"
+        },
+        {
+          "session": 33,
+          "correct": 4,
+          "total": 4,
+          "note": "Re-check 6: sway, creep, beak, roast (roast 33 s)"
+        },
+        {
+          "session": 33,
+          "correct": 2,
+          "total": 2,
+          "note": "Re-check 6 by ear: seat, ship right"
         }
       ]
     },
@@ -1043,6 +1082,12 @@
           "correct": null,
           "total": null,
           "note": "Status -> secure: er / ir / ur held cold: S27 4/4, Re-check 5 herd, chirp, surf (ar / or secure since S23)"
+        },
+        {
+          "session": 33,
+          "correct": 5,
+          "total": 5,
+          "note": "Re-check 6: chart, snort, perch, swirl, burst"
         }
       ]
     },
@@ -1164,6 +1209,12 @@
           "correct": null,
           "total": null,
           "note": "Status -> secure: ou / ow right cold in S25, S26, S28 (spout, frown)"
+        },
+        {
+          "session": 33,
+          "correct": 2,
+          "total": 2,
+          "note": "Re-check 6: pouch, growl (growl 37 s)"
         }
       ]
     },
@@ -1249,6 +1300,12 @@
           "correct": 1,
           "total": 1,
           "note": "RE-CHECK 5 new word: flight right"
+        },
+        {
+          "session": 33,
+          "correct": 1,
+          "total": 1,
+          "note": "Re-check 6: slight"
         }
       ]
     },
@@ -1317,6 +1374,12 @@
           "correct": 5,
           "total": 6,
           "note": "Two-syllable words COLD, no rule card: hamster (29 s), tennis, public, cobweb, mascot right; alien pidnub not read"
+        },
+        {
+          "session": 33,
+          "correct": 5,
+          "total": 5,
+          "note": "Re-check 6: two-syllable words cold cactus, problem, trumpet, absent, bandit all right but slow (cactus 26 s, problem 27 s, absent 68 s, bandit 118 s)"
         }
       ]
     },
@@ -1390,6 +1453,12 @@
           "correct": 1,
           "total": 1,
           "note": "RE-CHECK 5 new word: hunted right"
+        },
+        {
+          "session": 33,
+          "correct": 1,
+          "total": 1,
+          "note": "Re-check 6: landed"
         }
       ]
     },
@@ -1523,6 +1592,12 @@
           "correct": 0,
           "total": 1,
           "note": "Made-up two-syllable word pidnub not read"
+        },
+        {
+          "session": 33,
+          "correct": 5,
+          "total": 5,
+          "note": "Re-check 6: alien words jarn, torb, zight, glew 4/4 (S28 4/4) and two-syllable rontab (54 s)"
         }
       ]
     },
@@ -1806,6 +1881,12 @@
           "correct": 6,
           "total": 6,
           "note": "Quick words water, many, any, every, after, people all straight away (water 3 s, many 6 s, any 7 s; S31 45, 55, 31 s)"
+        },
+        {
+          "session": 33,
+          "correct": 19,
+          "total": 19,
+          "note": "Re-check 6: tricky words alone 19/19, first 12: 12/12 (S8 7, S13 10, S18 11, S23 11, S28 12); could 20 s, there 9 s, here 10 s"
         }
       ]
     },
@@ -2023,6 +2104,12 @@
           "correct": 54,
           "total": 58,
           "note": "Story 'The frog in the pond' (58 words) read 1 cold, take 1: 93% on marks (her, away, wanted, smiled; 2 self-corrections), 17 wcpm, 196 s. Read 2 100%, 47 wcpm. AUDIO (whisper): about 80-85% (Kim -> 'Tim', nan -> 'man', plant -> 'pick', her -> 'his', smiled -> 'smelt', filled -> 'failed', 'hopped away' lost)"
+        },
+        {
+          "session": 33,
+          "correct": 55,
+          "total": 60,
+          "note": "Re-check 6: cold story 'A cake for Gran' (60 words, level B, read once): 92% on marks (milk, kitchen, when, cut, best; 1 self-correction), 19 wcpm, 173 s, word by word (S28 93% / 17, S23 98% / 22, S18 91% / 20, S8 95% / 21). AUDIO (whisper): about 80% (Gran -> 'grand', 'eggs, milk and' -> 'eggs mix', Dad -> 'That', hot -> 'pot', soon -> 'should', When -> 'Now', cut -> 'put', best -> 'baked', hug -> 'cup')"
         }
       ]
     },
@@ -2198,6 +2285,12 @@
           "correct": null,
           "total": null,
           "note": "Cold story 17 wcpm. Beat your time: the S31 monkey story a day later 100%, 62 wcpm, 56 s (S31 cold 24). Speed words (same 24, 4th time): 22/24 in 47 s (S31 36 s, S30 62, S29 61); cloak, chirp not read"
+        },
+        {
+          "session": 33,
+          "correct": null,
+          "total": null,
+          "note": "Re-check 6: cold story 19 wcpm (17-25 since S8). Speed words (same 24, 5th time, re-check day): 22/24 in 58 s (S32 47 s, S31 36 s); shout, chirp not read"
         }
       ]
     },
@@ -2612,6 +2705,12 @@
           "correct": 2,
           "total": 2,
           "note": "Literal questions about 'The frog in the pond'"
+        },
+        {
+          "session": 33,
+          "correct": 2,
+          "total": 2,
+          "note": "Re-check 6: literal questions about 'A cake for Gran'"
         }
       ]
     },
@@ -2789,6 +2888,12 @@
           "correct": 1,
           "total": 1,
           "note": "Inference question about 'The frog in the pond'"
+        },
+        {
+          "session": 33,
+          "correct": 1,
+          "total": 1,
+          "note": "Re-check 6: inference question about 'A cake for Gran'"
         }
       ]
     },
@@ -3002,6 +3107,12 @@
           "correct": null,
           "total": null,
           "note": "Three sentences with the buttons: 'Yesterday a girl played fetch with her dog. Then they saw a big tree. At the end they went home.' 5.3 min"
+        },
+        {
+          "session": 33,
+          "correct": null,
+          "total": null,
+          "note": "Re-check 6 free writing, no frame (9 min): 'The dog was a coacee. / And the girl ate the dog.' 2 sentences, capitals and full stops, but the second does not make sense (probably 'the dog ate the cookie') and coacee for cookie"
         }
       ]
     },
@@ -3238,6 +3349,12 @@
           "correct": null,
           "total": null,
           "note": "Re-check 4: Then used to join the events"
+        },
+        {
+          "session": 33,
+          "correct": null,
+          "total": null,
+          "note": "Re-check 6: both sentences start with a capital and end with a full stop, no help"
         }
       ]
     },
@@ -3433,6 +3550,12 @@
           "correct": null,
           "total": null,
           "note": "Writing all in the past with no yesterday-word hint (played, saw, went)"
+        },
+        {
+          "session": 33,
+          "correct": null,
+          "total": null,
+          "note": "Re-check 6: past tense used (was, ate)"
         }
       ]
     },
@@ -3659,7 +3782,7 @@
     "sp1": {
       "area": "spelling",
       "name": "Segments words to spell",
-      "status": "learning",
+      "status": "secure",
       "evidence": [
         {
           "session": 1,
@@ -3720,6 +3843,12 @@
           "correct": 1,
           "total": 1,
           "note": "RE-CHECK 5 spelling: stuck"
+        },
+        {
+          "session": 33,
+          "correct": 1,
+          "total": 1,
+          "note": "Re-check 6: stuck right (S18, S23, S28 also right). Status -> secure"
         }
       ]
     },
@@ -3835,6 +3964,12 @@
           "correct": 3,
           "total": 3,
           "note": "RE-CHECK 5 spelling: said, with, because"
+        },
+        {
+          "session": 33,
+          "correct": 3,
+          "total": 3,
+          "note": "Re-check 6: said, with, because right"
         }
       ]
     },
@@ -4112,6 +4247,12 @@
           "correct": 9,
           "total": 9,
           "note": "RE-CHECK 5 spelling: make, bike, home, rain, play, tree, boat (S23 'bout'), seat (S23 'saet'), kite"
+        },
+        {
+          "session": 33,
+          "correct": 9,
+          "total": 9,
+          "note": "Re-check 6: make, bike, home, rain, play, tree, boat, seat, kite all right (same as S28)"
         }
       ]
     },
@@ -4193,6 +4334,12 @@
           "correct": 1,
           "total": 2,
           "note": "Cold spelling: kitten right; rabbit -> 'rabbet'"
+        },
+        {
+          "session": 33,
+          "correct": 0,
+          "total": 1,
+          "note": "Re-check 6: rabbit -> 'rabbet' again (S31 'rabett', S32 'rabbet')"
         }
       ]
     },
@@ -4291,6 +4438,12 @@
           "correct": 1,
           "total": 2,
           "note": "Cold spelling, no 'add e d' card: jumped right; played -> 'play'"
+        },
+        {
+          "session": 33,
+          "correct": 2,
+          "total": 2,
+          "note": "Re-check 6: jumped right (S28 'jomped'), played right (S32 'play')"
         }
       ]
     },
